@@ -193,7 +193,8 @@
   "9788ccfbaf0b1aa7c0289f34bae7b1e9",
   "876808755a0a5bebdfe369bdd3a9fe06",
   "f9ee603e33ffc1aa5f4b56eed20f8a86",
-  "a45af6ffffcbccea9cd8d3fdd62d0444"
+  "a45af6ffffcbccea9cd8d3fdd62d0444",
+  "c0e4bc08a9422a3c7eefe4c347107121"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -389,28 +390,28 @@
   "viral king set video shows shah rukh khan shooting with daughter suhana fans react",
   "justin timberlake was really reluctant to make tell all documentary i ve gone through a lot in the last five years",
   "hollow knight silksong unveils first sea of sorrow dlc trailer release date announced",
-  "ramayana box office day 24 live ranbir sai and yash s set to cross rs 1010 crore net"
+  "ramayana box office day 24 live ranbir sai and yash s set to cross rs 1010 crore net",
+  "namit malhotra plans gta style game based on ramayana as film crosses rs 1 000 cr net"
  ],
- "last_post_ts": 1795864962.9689877,
+ "last_post_ts": 1795897552.2329628,
  "recent_categories": [
-  "movies",
   "viral",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "variety.com",
   "nintendoeverything",
+  "timesofindia.indiatimes.com",
   "timesofindia.indiatimes.com"
  ],
  "recent_shapes": [
-  "cold_open",
   "hot_take",
-  "receipts"
+  "receipts",
+  "react_split"
  ],
  "recent_photo_ids": [
-  40084417,
   15610070,
   33568244,
   18660132,
@@ -419,9 +420,19 @@
   27062308,
   12718976,
   12719126,
-  8652199
+  8652199,
+  41299182
  ],
  "photo_vault": [
+  {
+   "id": 41299182,
+   "url": "https://images.pexels.com/photos/41299182/pexels-photo-41299182.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 863,
+   "h": 1300,
+   "photographer": "Hugo Guillemard",
+   "appeal": 0.711,
+   "ts": 1795897547
+  },
   {
    "id": 33568244,
    "url": "https://images.pexels.com/photos/33568244/pexels-photo-33568244.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
@@ -505,15 +516,11 @@
   }
  ],
  "recent_personas": [
-  "kabir",
-  "dev"
+  "dev",
+  "ananya"
  ],
- "post_counter": 194,
+ "post_counter": 195,
  "category_days": {
-  "2026-11-22": {
-   "movies": 1,
-   "gaming": 1
-  },
   "2026-11-23": {
    "movies": 1,
    "gaming": 1
@@ -537,21 +544,28 @@
   "2026-11-28": {
    "gaming": 1,
    "movies": 1
+  },
+  "2026-11-29": {
+   "gaming": 1
   }
  },
- "bengali_date": "2026-11-28",
- "bengali_count": 1,
+ "bengali_date": "2026-11-29",
+ "bengali_count": 0,
  "recent_first_words": [
-  "right",
   "holy",
-  "just"
+  "just",
+  "drop"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-11-28",
+ "follow_cta_date": "2026-11-29",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1795882629
+ "recent_hooks": [
+  "predict"
+ ],
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
