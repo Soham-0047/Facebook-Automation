@@ -197,7 +197,8 @@
   "c0e4bc08a9422a3c7eefe4c347107121",
   "1233cd85574d614edd4552cd49c6ea2b",
   "a77e2d5df715135fd96868234b6509c4",
-  "7433f67512bfac7763a0bfa456e8078b"
+  "7433f67512bfac7763a0bfa456e8078b",
+  "df0013dd520a25264d69c1a9b6b87b14"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -397,28 +398,28 @@
   "namit malhotra plans gta style game based on ramayana as film crosses rs 1 000 cr net",
   "david fincher reveals the further mis adventures of cliff booth could be his last movie",
   "xenoblade chronicles 3 nintendo switch 2 edition gets new overview trailer",
-  "icymi avengers doomsday drops its final trailer kaaliya first look unveiled and ted lasso returns for season 5"
+  "icymi avengers doomsday drops its final trailer kaaliya first look unveiled and ted lasso returns for season 5",
+  "gta vi s 3 79 billion debut signals a stunning shift in america s entertainment industry fox business"
  ],
- "last_post_ts": 1796043436.6983476,
+ "last_post_ts": 1796093352.4455132,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "deadline.com",
   "heypoorplayer",
-  "socialketchup"
+  "socialketchup",
+  "foxbusiness.com"
  ],
  "recent_shapes": [
-  "cold_open",
   "guess_what",
-  "hot_take"
+  "hot_take",
+  "question_hook"
  ],
  "recent_photo_ids": [
-  13762170,
   11216318,
   27062308,
   12718976,
@@ -427,7 +428,8 @@
   41299182,
   4329870,
   12718989,
-  12810653
+  12810653,
+  15442518
  ],
  "photo_vault": [
   {
@@ -549,15 +551,11 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "meera"
+  "meera",
+  "ananya"
  ],
- "post_counter": 198,
+ "post_counter": 199,
  "category_days": {
-  "2026-11-24": {
-   "viral": 1,
-   "movies": 1
-  },
   "2026-11-25": {
    "gaming": 1,
    "viral": 1
@@ -581,21 +579,25 @@
   "2026-11-30": {
    "gaming": 1,
    "movies": 1
+  },
+  "2026-12-01": {
+   "gaming": 1
   }
  },
- "bengali_date": "2026-11-30",
+ "bengali_date": "2026-12-01",
  "bengali_count": 0,
  "recent_first_words": [
-  "right",
   "a",
-  "whoa"
+  "whoa",
+  "ever"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-11-30",
- "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796070242
+ "follow_cta_date": "2026-12-01",
+ "follow_ctas_today": 0,
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
