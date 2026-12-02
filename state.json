@@ -199,7 +199,8 @@
   "a77e2d5df715135fd96868234b6509c4",
   "7433f67512bfac7763a0bfa456e8078b",
   "df0013dd520a25264d69c1a9b6b87b14",
-  "20fbe3e21986aac1f4f861b6527aacdc"
+  "20fbe3e21986aac1f4f861b6527aacdc",
+  "cbfbeb1cfda7435611a5d50b28a70424"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -401,28 +402,28 @@
   "xenoblade chronicles 3 nintendo switch 2 edition gets new overview trailer",
   "icymi avengers doomsday drops its final trailer kaaliya first look unveiled and ted lasso returns for season 5",
   "gta vi s 3 79 billion debut signals a stunning shift in america s entertainment industry fox business",
-  "the studio season 2 gets release date first trailer and celeb guest star lineup"
+  "the studio season 2 gets release date first trailer and celeb guest star lineup",
+  "gta 6 s console launch took a chunk out of steam s november revenue analyst says"
  ],
- "last_post_ts": 1796156780.2191718,
+ "last_post_ts": 1796209388.9829879,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "socialketchup",
   "foxbusiness.com",
-  "ign.com"
+  "ign.com",
+  "gamespot.com"
  ],
  "recent_shapes": [
-  "hot_take",
   "question_hook",
-  "contrarian"
+  "contrarian",
+  "mini_story"
  ],
  "recent_photo_ids": [
-  12718976,
   12719126,
   8652199,
   41299182,
@@ -431,7 +432,8 @@
   12810653,
   15442518,
   36448444,
-  11216318
+  11216318,
+  9821830
  ],
  "photo_vault": [
   {
@@ -480,6 +482,15 @@
    "ts": 1795815037
   },
   {
+   "id": 9821830,
+   "url": "https://images.pexels.com/photos/9821830/pexels-photo-9821830.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Anastasia  Shuraeva",
+   "appeal": 0.661,
+   "ts": 1796209383
+  },
+  {
    "id": 8652476,
    "url": "https://images.pexels.com/photos/8652476/pexels-photo-8652476.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
    "w": 975,
@@ -487,6 +498,15 @@
    "photographer": "hello aesthe",
    "appeal": 0.655,
    "ts": 1795864957
+  },
+  {
+   "id": 12377483,
+   "url": "https://images.pexels.com/photos/12377483/pexels-photo-12377483.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 731,
+   "h": 1300,
+   "photographer": "Imthiyaz Syed",
+   "appeal": 0.654,
+   "ts": 1796209383
   },
   {
    "id": 34084882,
@@ -550,13 +570,22 @@
    "photographer": "ROMAN ODINTSOV",
    "appeal": 0.624,
    "ts": 1795985130
+  },
+  {
+   "id": 34625043,
+   "url": "https://images.pexels.com/photos/34625043/pexels-photo-34625043.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Matheus Bertelli",
+   "appeal": 0.62,
+   "ts": 1796209383
   }
  ],
  "recent_personas": [
-  "ananya",
-  "dev"
+  "dev",
+  "kabir"
  ],
- "post_counter": 200,
+ "post_counter": 201,
  "category_days": {
   "2026-11-26": {
    "gaming": 1,
@@ -582,22 +611,27 @@
    "gaming": 1
   },
   "2026-12-02": {
-   "movies": 1
+   "movies": 1,
+   "gaming": 1
   }
  },
  "bengali_date": "2026-12-02",
  "bengali_count": 1,
  "recent_first_words": [
-  "whoa",
   "ever",
-  "everyone"
+  "everyone",
+  "i"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-02",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796186753
+ "recent_hooks": [
+  "so_stands"
+ ],
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
