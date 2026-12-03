@@ -200,7 +200,8 @@
   "7433f67512bfac7763a0bfa456e8078b",
   "df0013dd520a25264d69c1a9b6b87b14",
   "20fbe3e21986aac1f4f861b6527aacdc",
-  "cbfbeb1cfda7435611a5d50b28a70424"
+  "cbfbeb1cfda7435611a5d50b28a70424",
+  "2523dd7f85a5a2fc9b33573c2b36b0d2"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -403,28 +404,28 @@
   "icymi avengers doomsday drops its final trailer kaaliya first look unveiled and ted lasso returns for season 5",
   "gta vi s 3 79 billion debut signals a stunning shift in america s entertainment industry fox business",
   "the studio season 2 gets release date first trailer and celeb guest star lineup",
-  "gta 6 s console launch took a chunk out of steam s november revenue analyst says"
+  "gta 6 s console launch took a chunk out of steam s november revenue analyst says",
+  "spider man brand new day post credit scene leaked"
  ],
- "last_post_ts": 1796209388.9829879,
+ "last_post_ts": 1796261828.813131,
  "recent_categories": [
-  "gaming",
   "movies",
   "gaming",
   "movies",
-  "gaming"
+  "gaming",
+  "movies"
  ],
  "recent_domains": [
-  "foxbusiness.com",
   "ign.com",
-  "gamespot.com"
+  "gamespot.com",
+  "timesofindia.indiatimes.com"
  ],
  "recent_shapes": [
-  "question_hook",
   "contrarian",
-  "mini_story"
+  "mini_story",
+  "cold_open"
  ],
  "recent_photo_ids": [
-  12719126,
   8652199,
   41299182,
   4329870,
@@ -433,7 +434,8 @@
   15442518,
   36448444,
   11216318,
-  9821830
+  9821830,
+  38691340
  ],
  "photo_vault": [
   {
@@ -582,15 +584,11 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "kabir"
+  "kabir",
+  "dev"
  ],
- "post_counter": 201,
+ "post_counter": 202,
  "category_days": {
-  "2026-11-26": {
-   "gaming": 1,
-   "movies": 1
-  },
   "2026-11-27": {
    "viral": 1,
    "movies": 1
@@ -613,21 +611,25 @@
   "2026-12-02": {
    "movies": 1,
    "gaming": 1
+  },
+  "2026-12-03": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-02",
- "bengali_count": 1,
+ "bengali_date": "2026-12-03",
+ "bengali_count": 0,
  "recent_first_words": [
-  "ever",
   "everyone",
-  "i"
+  "i",
+  "right"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-02",
- "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796251917
+ "follow_cta_date": "2026-12-03",
+ "follow_ctas_today": 1,
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
