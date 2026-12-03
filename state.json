@@ -201,7 +201,8 @@
   "df0013dd520a25264d69c1a9b6b87b14",
   "20fbe3e21986aac1f4f861b6527aacdc",
   "cbfbeb1cfda7435611a5d50b28a70424",
-  "2523dd7f85a5a2fc9b33573c2b36b0d2"
+  "2523dd7f85a5a2fc9b33573c2b36b0d2",
+  "e8e7aa39f3cdb4793b173e0e597614d2"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -405,29 +406,28 @@
   "gta vi s 3 79 billion debut signals a stunning shift in america s entertainment industry fox business",
   "the studio season 2 gets release date first trailer and celeb guest star lineup",
   "gta 6 s console launch took a chunk out of steam s november revenue analyst says",
-  "spider man brand new day post credit scene leaked"
+  "spider man brand new day post credit scene leaked",
+  "grammy winning artist alicia keys to perform at super bowl lxi"
  ],
- "last_post_ts": 1796261828.813131,
+ "last_post_ts": 1796310665.426531,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "music"
  ],
  "recent_domains": [
-  "ign.com",
   "gamespot.com",
-  "timesofindia.indiatimes.com"
+  "timesofindia.indiatimes.com",
+  "touchdownwire"
  ],
  "recent_shapes": [
-  "contrarian",
   "mini_story",
-  "cold_open"
+  "cold_open",
+  "guess_what"
  ],
  "recent_photo_ids": [
-  8652199,
-  41299182,
   4329870,
   12718989,
   12810653,
@@ -435,7 +435,9 @@
   36448444,
   11216318,
   9821830,
-  38691340
+  38691340,
+  7005685,
+  7005689
  ],
  "photo_vault": [
   {
@@ -446,6 +448,15 @@
    "photographer": "Hugo Guillemard",
    "appeal": 0.711,
    "ts": 1795897547
+  },
+  {
+   "id": 7005685,
+   "url": "https://images.pexels.com/photos/7005685/pexels-photo-7005685.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "RDNE Stock project",
+   "appeal": 0.695,
+   "ts": 1796310660
   },
   {
    "id": 33568244,
@@ -584,10 +595,10 @@
   }
  ],
  "recent_personas": [
-  "kabir",
-  "dev"
+  "dev",
+  "riya"
  ],
- "post_counter": 202,
+ "post_counter": 203,
  "category_days": {
   "2026-11-27": {
    "viral": 1,
@@ -613,22 +624,28 @@
    "gaming": 1
   },
   "2026-12-03": {
-   "movies": 1
+   "movies": 1,
+   "music": 1
   }
  },
  "bengali_date": "2026-12-03",
- "bengali_count": 0,
+ "bengali_count": 1,
  "recent_first_words": [
-  "everyone",
   "i",
-  "right"
+  "right",
+  "a"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-03",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796289259
+ "recent_hooks": [
+  "first_comment"
+ ],
+ "recent_formats": [
+  "portrait",
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
