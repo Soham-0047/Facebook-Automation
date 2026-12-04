@@ -202,7 +202,8 @@
   "20fbe3e21986aac1f4f861b6527aacdc",
   "cbfbeb1cfda7435611a5d50b28a70424",
   "2523dd7f85a5a2fc9b33573c2b36b0d2",
-  "e8e7aa39f3cdb4793b173e0e597614d2"
+  "e8e7aa39f3cdb4793b173e0e597614d2",
+  "790d799ba1fad43bfe649670ed99116d"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -407,28 +408,28 @@
   "the studio season 2 gets release date first trailer and celeb guest star lineup",
   "gta 6 s console launch took a chunk out of steam s november revenue analyst says",
   "spider man brand new day post credit scene leaked",
-  "grammy winning artist alicia keys to perform at super bowl lxi"
+  "grammy winning artist alicia keys to perform at super bowl lxi",
+  "playstation gets guinness world record as retains title of best selling home video game console brand of all time"
  ],
- "last_post_ts": 1796310665.426531,
+ "last_post_ts": 1796356481.728286,
  "recent_categories": [
-  "gaming",
   "movies",
   "gaming",
   "movies",
-  "music"
+  "music",
+  "gaming"
  ],
  "recent_domains": [
-  "gamespot.com",
   "timesofindia.indiatimes.com",
-  "touchdownwire"
+  "touchdownwire",
+  "mynintendonews"
  ],
  "recent_shapes": [
-  "mini_story",
   "cold_open",
-  "guess_what"
+  "guess_what",
+  "listicle"
  ],
  "recent_photo_ids": [
-  4329870,
   12718989,
   12810653,
   15442518,
@@ -437,7 +438,8 @@
   9821830,
   38691340,
   7005685,
-  7005689
+  7005689,
+  12377483
  ],
  "photo_vault": [
   {
@@ -519,7 +521,7 @@
    "h": 1300,
    "photographer": "Imthiyaz Syed",
    "appeal": 0.654,
-   "ts": 1796209383
+   "ts": 1796356476
   },
   {
    "id": 34084882,
@@ -585,25 +587,30 @@
    "ts": 1795985130
   },
   {
+   "id": 7562427,
+   "url": "https://images.pexels.com/photos/7562427/pexels-photo-7562427.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "SHVETS production",
+   "appeal": 0.623,
+   "ts": 1796356476
+  },
+  {
    "id": 34625043,
    "url": "https://images.pexels.com/photos/34625043/pexels-photo-34625043.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
    "w": 867,
    "h": 1300,
    "photographer": "Matheus Bertelli",
    "appeal": 0.62,
-   "ts": 1796209383
+   "ts": 1796356476
   }
  ],
  "recent_personas": [
-  "dev",
-  "riya"
+  "riya",
+  "arjun"
  ],
- "post_counter": 203,
+ "post_counter": 204,
  "category_days": {
-  "2026-11-27": {
-   "viral": 1,
-   "movies": 1
-  },
   "2026-11-28": {
    "gaming": 1,
    "movies": 1
@@ -626,21 +633,25 @@
   "2026-12-03": {
    "movies": 1,
    "music": 1
+  },
+  "2026-12-04": {
+   "gaming": 1
   }
  },
- "bengali_date": "2026-12-03",
- "bengali_count": 1,
+ "bengali_date": "2026-12-04",
+ "bengali_count": 0,
  "recent_first_words": [
-  "i",
   "right",
-  "a"
+  "a",
+  "playstation"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-03",
- "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796349994
+ "follow_cta_date": "2026-12-04",
+ "follow_ctas_today": 0,
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
