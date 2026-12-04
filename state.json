@@ -204,7 +204,8 @@
   "2523dd7f85a5a2fc9b33573c2b36b0d2",
   "e8e7aa39f3cdb4793b173e0e597614d2",
   "790d799ba1fad43bfe649670ed99116d",
-  "fe7a283e2464b06974dbdd20c52da488"
+  "fe7a283e2464b06974dbdd20c52da488",
+  "52ce630ed79493181d72b4eca83cffc9"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -411,37 +412,38 @@
   "spider man brand new day post credit scene leaked",
   "grammy winning artist alicia keys to perform at super bowl lxi",
   "playstation gets guinness world record as retains title of best selling home video game console brand of all time",
-  "nivin pauly dreams of rs 1000 crore film and oscar for malayalam cinema naming rrr and ramayana as e"
+  "nivin pauly dreams of rs 1000 crore film and oscar for malayalam cinema naming rrr and ramayana as e",
+  "drake is coming to fortnite rapper announces video game concert"
  ],
- "last_post_ts": 1796374701.5598314,
+ "last_post_ts": 1796398832.76079,
  "recent_categories": [
-  "gaming",
   "movies",
   "music",
   "gaming",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "touchdownwire",
   "mynintendonews",
-  "thetimesofindia"
+  "thetimesofindia",
+  "billboard.com"
  ],
  "recent_shapes": [
-  "guess_what",
   "listicle",
-  "question_hook"
+  "question_hook",
+  "stat_first"
  ],
  "recent_photo_ids": [
-  12810653,
-  15442518,
-  36448444,
   11216318,
   9821830,
   38691340,
   7005685,
   7005689,
   12377483,
-  18573163
+  18573163,
+  16118362,
+  10063057,
+  9972647
  ],
  "photo_vault": [
   {
@@ -497,6 +499,15 @@
    "photographer": "ROMAN ODINTSOV",
    "appeal": 0.666,
    "ts": 1795815037
+  },
+  {
+   "id": 16118362,
+   "url": "https://images.pexels.com/photos/16118362/pexels-photo-16118362.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Valentin Angel Fernandez",
+   "appeal": 0.666,
+   "ts": 1796398825
   },
   {
    "id": 9821830,
@@ -589,6 +600,15 @@
    "ts": 1795951817
   },
   {
+   "id": 9972647,
+   "url": "https://images.pexels.com/photos/9972647/pexels-photo-9972647.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Faruk Tokluoğlu",
+   "appeal": 0.629,
+   "ts": 1796398825
+  },
+  {
    "id": 12718977,
    "url": "https://images.pexels.com/photos/12718977/pexels-photo-12718977.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
    "w": 867,
@@ -617,10 +637,10 @@
   }
  ],
  "recent_personas": [
-  "arjun",
-  "kabir"
+  "kabir",
+  "meera"
  ],
- "post_counter": 205,
+ "post_counter": 206,
  "category_days": {
   "2026-11-28": {
    "gaming": 1,
@@ -646,16 +666,16 @@
    "music": 1
   },
   "2026-12-04": {
-   "gaming": 1,
+   "gaming": 2,
    "movies": 1
   }
  },
  "bengali_date": "2026-12-04",
  "bengali_count": 0,
  "recent_first_words": [
-  "a",
   "playstation",
-  "ever"
+  "ever",
+  "drake"
  ],
  "watchlist": [],
  "followups_date": "",
@@ -663,7 +683,7 @@
  "follow_cta_date": "2026-12-04",
  "follow_ctas_today": 0,
  "recent_formats": [
-  "portrait"
+  "square"
  ],
  "last_post_was_special": false
 }
