@@ -203,7 +203,8 @@
   "cbfbeb1cfda7435611a5d50b28a70424",
   "2523dd7f85a5a2fc9b33573c2b36b0d2",
   "e8e7aa39f3cdb4793b173e0e597614d2",
-  "790d799ba1fad43bfe649670ed99116d"
+  "790d799ba1fad43bfe649670ed99116d",
+  "fe7a283e2464b06974dbdd20c52da488"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -409,28 +410,28 @@
   "gta 6 s console launch took a chunk out of steam s november revenue analyst says",
   "spider man brand new day post credit scene leaked",
   "grammy winning artist alicia keys to perform at super bowl lxi",
-  "playstation gets guinness world record as retains title of best selling home video game console brand of all time"
+  "playstation gets guinness world record as retains title of best selling home video game console brand of all time",
+  "nivin pauly dreams of rs 1000 crore film and oscar for malayalam cinema naming rrr and ramayana as e"
  ],
- "last_post_ts": 1796356481.728286,
+ "last_post_ts": 1796374701.5598314,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "music",
-  "gaming"
+  "gaming",
+  "movies"
  ],
  "recent_domains": [
-  "timesofindia.indiatimes.com",
   "touchdownwire",
-  "mynintendonews"
+  "mynintendonews",
+  "thetimesofindia"
  ],
  "recent_shapes": [
-  "cold_open",
   "guess_what",
-  "listicle"
+  "listicle",
+  "question_hook"
  ],
  "recent_photo_ids": [
-  12718989,
   12810653,
   15442518,
   36448444,
@@ -439,7 +440,8 @@
   38691340,
   7005685,
   7005689,
-  12377483
+  12377483,
+  18573163
  ],
  "photo_vault": [
   {
@@ -504,6 +506,15 @@
    "photographer": "Anastasia  Shuraeva",
    "appeal": 0.661,
    "ts": 1796209383
+  },
+  {
+   "id": 18573163,
+   "url": "https://images.pexels.com/photos/18573163/pexels-photo-18573163.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Valeria Boltneva",
+   "appeal": 0.657,
+   "ts": 1796374696
   },
   {
    "id": 8652476,
@@ -606,10 +617,10 @@
   }
  ],
  "recent_personas": [
-  "riya",
-  "arjun"
+  "arjun",
+  "kabir"
  ],
- "post_counter": 204,
+ "post_counter": 205,
  "category_days": {
   "2026-11-28": {
    "gaming": 1,
@@ -635,15 +646,16 @@
    "music": 1
   },
   "2026-12-04": {
-   "gaming": 1
+   "gaming": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-04",
  "bengali_count": 0,
  "recent_first_words": [
-  "right",
   "a",
-  "playstation"
+  "playstation",
+  "ever"
  ],
  "watchlist": [],
  "followups_date": "",
@@ -651,7 +663,7 @@
  "follow_cta_date": "2026-12-04",
  "follow_ctas_today": 0,
  "recent_formats": [
-  "square"
+  "portrait"
  ],
  "last_post_was_special": false
 }
