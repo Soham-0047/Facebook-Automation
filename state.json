@@ -207,7 +207,8 @@
   "fe7a283e2464b06974dbdd20c52da488",
   "52ce630ed79493181d72b4eca83cffc9",
   "5ca687f6b0904841bccecf8b9c652b0d",
-  "0474ef874f3a364a2b1ea777ccf208a3"
+  "0474ef874f3a364a2b1ea777ccf208a3",
+  "3d6a6ee4d50e18a55516a0248b081e85"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -417,28 +418,28 @@
   "nivin pauly dreams of rs 1000 crore film and oscar for malayalam cinema naming rrr and ramayana as e",
   "drake is coming to fortnite rapper announces video game concert",
   "the morning show season 5 release date first look photos deadline",
-  "avengers doomsday craze hits pakistan viral video"
+  "avengers doomsday craze hits pakistan viral video",
+  "final golden globes nominations predictions the odyssey chases history as robert pattinson eyes a rare film hat trick"
  ],
- "last_post_ts": 1796470225.0505538,
+ "last_post_ts": 1796503565.6812463,
  "recent_categories": [
-  "gaming",
   "movies",
   "gaming",
   "movies",
-  "viral"
+  "viral",
+  "movies"
  ],
  "recent_domains": [
-  "billboard.com",
   "deadline.com",
-  "timesofindia.indiatimes.com"
+  "timesofindia.indiatimes.com",
+  "variety.com"
  ],
  "recent_shapes": [
-  "stat_first",
   "hot_take",
-  "receipts"
+  "receipts",
+  "react_split"
  ],
  "recent_photo_ids": [
-  7005685,
   7005689,
   12377483,
   18573163,
@@ -447,7 +448,8 @@
   9972647,
   27062308,
   12810653,
-  38691355
+  38691355,
+  4329870
  ],
  "photo_vault": [
   {
@@ -574,7 +576,7 @@
    "h": 1300,
    "photographer": "Fabio Lange",
    "appeal": 0.65,
-   "ts": 1795951817
+   "ts": 1796503560
   },
   {
    "id": 12718989,
@@ -601,7 +603,7 @@
    "h": 1300,
    "photographer": "cottonbro studio",
    "appeal": 0.637,
-   "ts": 1795951817
+   "ts": 1796503560
   },
   {
    "id": 9972647,
@@ -641,15 +643,11 @@
   }
  ],
  "recent_personas": [
-  "ananya",
-  "kabir"
+  "kabir",
+  "arjun"
  ],
- "post_counter": 208,
+ "post_counter": 209,
  "category_days": {
-  "2026-11-29": {
-   "gaming": 1,
-   "movies": 1
-  },
   "2026-11-30": {
    "gaming": 1,
    "movies": 1
@@ -672,21 +670,25 @@
   "2026-12-05": {
    "movies": 1,
    "viral": 1
+  },
+  "2026-12-06": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-05",
- "bengali_count": 1,
+ "bengali_date": "2026-12-06",
+ "bengali_count": 0,
  "recent_first_words": [
-  "drake",
   "finally",
-  "the"
+  "the",
+  "drop"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-05",
+ "follow_cta_date": "2026-12-06",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796488092
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
