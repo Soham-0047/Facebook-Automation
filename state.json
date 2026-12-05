@@ -206,7 +206,8 @@
   "790d799ba1fad43bfe649670ed99116d",
   "fe7a283e2464b06974dbdd20c52da488",
   "52ce630ed79493181d72b4eca83cffc9",
-  "5ca687f6b0904841bccecf8b9c652b0d"
+  "5ca687f6b0904841bccecf8b9c652b0d",
+  "0474ef874f3a364a2b1ea777ccf208a3"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -415,29 +416,28 @@
   "playstation gets guinness world record as retains title of best selling home video game console brand of all time",
   "nivin pauly dreams of rs 1000 crore film and oscar for malayalam cinema naming rrr and ramayana as e",
   "drake is coming to fortnite rapper announces video game concert",
-  "the morning show season 5 release date first look photos deadline"
+  "the morning show season 5 release date first look photos deadline",
+  "avengers doomsday craze hits pakistan viral video"
  ],
- "last_post_ts": 1796418236.4942017,
+ "last_post_ts": 1796470225.0505538,
  "recent_categories": [
-  "music",
   "gaming",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "viral"
  ],
  "recent_domains": [
-  "thetimesofindia",
   "billboard.com",
-  "deadline.com"
+  "deadline.com",
+  "timesofindia.indiatimes.com"
  ],
  "recent_shapes": [
-  "question_hook",
   "stat_first",
-  "hot_take"
+  "hot_take",
+  "receipts"
  ],
  "recent_photo_ids": [
-  9821830,
-  38691340,
   7005685,
   7005689,
   12377483,
@@ -445,7 +445,9 @@
   16118362,
   10063057,
   9972647,
-  27062308
+  27062308,
+  12810653,
+  38691355
  ],
  "photo_vault": [
   {
@@ -491,7 +493,7 @@
    "h": 1300,
    "photographer": "Adhen Wijaya Kusuma",
    "appeal": 0.673,
-   "ts": 1796043432
+   "ts": 1796470218
   },
   {
    "id": 12719126,
@@ -639,10 +641,10 @@
   }
  ],
  "recent_personas": [
-  "meera",
-  "ananya"
+  "ananya",
+  "kabir"
  ],
- "post_counter": 207,
+ "post_counter": 208,
  "category_days": {
   "2026-11-29": {
    "gaming": 1,
@@ -668,22 +670,28 @@
    "movies": 1
   },
   "2026-12-05": {
-   "movies": 1
+   "movies": 1,
+   "viral": 1
   }
  },
  "bengali_date": "2026-12-05",
- "bengali_count": 0,
+ "bengali_count": 1,
  "recent_first_words": [
-  "ever",
   "drake",
-  "finally"
+  "finally",
+  "the"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-05",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796462207
+ "recent_hooks": [
+  "vote_fire"
+ ],
+ "recent_formats": [
+  "portrait",
+  "square"
+ ],
+ "last_post_was_special": false
 }
