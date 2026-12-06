@@ -208,7 +208,8 @@
   "52ce630ed79493181d72b4eca83cffc9",
   "5ca687f6b0904841bccecf8b9c652b0d",
   "0474ef874f3a364a2b1ea777ccf208a3",
-  "3d6a6ee4d50e18a55516a0248b081e85"
+  "3d6a6ee4d50e18a55516a0248b081e85",
+  "7058f1b43e7dee00e66eaa7b6c8769bc"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -419,29 +420,28 @@
   "drake is coming to fortnite rapper announces video game concert",
   "the morning show season 5 release date first look photos deadline",
   "avengers doomsday craze hits pakistan viral video",
-  "final golden globes nominations predictions the odyssey chases history as robert pattinson eyes a rare film hat trick"
+  "final golden globes nominations predictions the odyssey chases history as robert pattinson eyes a rare film hat trick",
+  "fortnite breaks world record after more than 19 million players tune in to drake s out of time concert"
  ],
- "last_post_ts": 1796503565.6812463,
+ "last_post_ts": 1796556258.3702016,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "viral",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "deadline.com",
   "timesofindia.indiatimes.com",
-  "variety.com"
+  "variety.com",
+  "ign.com"
  ],
  "recent_shapes": [
-  "hot_take",
   "receipts",
-  "react_split"
+  "react_split",
+  "listicle"
  ],
  "recent_photo_ids": [
-  7005689,
-  12377483,
   18573163,
   16118362,
   10063057,
@@ -449,7 +449,9 @@
   27062308,
   12810653,
   38691355,
-  4329870
+  4329870,
+  2067689,
+  29827717
  ],
  "photo_vault": [
   {
@@ -643,10 +645,10 @@
   }
  ],
  "recent_personas": [
-  "kabir",
-  "arjun"
+  "arjun",
+  "ananya"
  ],
- "post_counter": 209,
+ "post_counter": 210,
  "category_days": {
   "2026-11-30": {
    "gaming": 1,
@@ -672,22 +674,25 @@
    "viral": 1
   },
   "2026-12-06": {
-   "movies": 1
+   "movies": 1,
+   "gaming": 1
   }
  },
  "bengali_date": "2026-12-06",
- "bengali_count": 0,
+ "bengali_count": 1,
  "recent_first_words": [
-  "finally",
   "the",
-  "drop"
+  "drop",
+  "fortnite"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-06",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796547591
+ "recent_formats": [
+  "portrait",
+  "square"
+ ],
+ "last_post_was_special": false
 }
