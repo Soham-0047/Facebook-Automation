@@ -210,7 +210,8 @@
   "0474ef874f3a364a2b1ea777ccf208a3",
   "3d6a6ee4d50e18a55516a0248b081e85",
   "7058f1b43e7dee00e66eaa7b6c8769bc",
-  "b43d701e4f76ea03c8f3c2354ae7dd3f"
+  "b43d701e4f76ea03c8f3c2354ae7dd3f",
+  "7b8f5dace0c04e01a9cd843e924ae5f8"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -423,37 +424,38 @@
   "avengers doomsday craze hits pakistan viral video",
   "final golden globes nominations predictions the odyssey chases history as robert pattinson eyes a rare film hat trick",
   "fortnite breaks world record after more than 19 million players tune in to drake s out of time concert",
-  "ranveer hugs rashmika bonds with j balvin at abu dhabi f1 grand prix 2026"
+  "ranveer hugs rashmika bonds with j balvin at abu dhabi f1 grand prix 2026",
+  "american choir s rendition of 500 year old indian song in swiss church racks up 5m views on youtube"
  ],
- "last_post_ts": 1796590001.8395324,
+ "last_post_ts": 1796647291.5019433,
  "recent_categories": [
-  "movies",
   "viral",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "viral"
  ],
  "recent_domains": [
-  "variety.com",
   "ign.com",
-  "timesofindia.indiatimes.com"
+  "timesofindia.indiatimes.com",
+  "abcnews.com"
  ],
  "recent_shapes": [
-  "react_split",
   "listicle",
-  "stat_first"
+  "stat_first",
+  "cold_open"
  ],
  "recent_photo_ids": [
-  9972647,
-  27062308,
-  12810653,
   38691355,
   4329870,
   2067689,
   29827717,
   18959174,
   31331380,
-  31204632
+  31204632,
+  7005685,
+  35844840,
+  6345327
  ],
  "photo_vault": [
   {
@@ -472,7 +474,7 @@
    "h": 1300,
    "photographer": "RDNE Stock project",
    "appeal": 0.695,
-   "ts": 1796310660
+   "ts": 1796647284
   },
   {
    "id": 33568244,
@@ -647,10 +649,10 @@
   }
  ],
  "recent_personas": [
-  "ananya",
-  "dev"
+  "dev",
+  "riya"
  ],
- "post_counter": 211,
+ "post_counter": 212,
  "category_days": {
   "2026-12-01": {
    "gaming": 1
@@ -676,22 +678,24 @@
    "gaming": 1
   },
   "2026-12-07": {
-   "movies": 1
+   "movies": 1,
+   "viral": 1
   }
  },
  "bengali_date": "2026-12-07",
  "bengali_count": 0,
  "recent_first_words": [
-  "drop",
   "fortnite",
-  "ranveer"
+  "ranveer",
+  "right"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-07",
- "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796637564
+ "follow_ctas_today": 1,
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
