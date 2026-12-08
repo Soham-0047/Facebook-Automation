@@ -212,7 +212,8 @@
   "7058f1b43e7dee00e66eaa7b6c8769bc",
   "b43d701e4f76ea03c8f3c2354ae7dd3f",
   "7b8f5dace0c04e01a9cd843e924ae5f8",
-  "f316ebdcb68adf5ccfe4c20cf94e7faf"
+  "f316ebdcb68adf5ccfe4c20cf94e7faf",
+  "99f135248afe362c7165eeb72560f607"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -427,37 +428,38 @@
   "fortnite breaks world record after more than 19 million players tune in to drake s out of time concert",
   "ranveer hugs rashmika bonds with j balvin at abu dhabi f1 grand prix 2026",
   "american choir s rendition of 500 year old indian song in swiss church racks up 5m views on youtube",
-  "harry potter s1 final trailer makers tease first glimpse of voldemort with janet mcteer more"
+  "harry potter s1 final trailer makers tease first glimpse of voldemort with janet mcteer more",
+  "grammys 2026 the hottest looks from the red carpet at music s biggest awards"
  ],
- "last_post_ts": 1796696715.9516494,
+ "last_post_ts": 1796738219.6459575,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "viral",
-  "movies"
+  "movies",
+  "music"
  ],
  "recent_domains": [
-  "timesofindia.indiatimes.com",
   "abcnews.com",
-  "timesofindia.indiatimes.com"
+  "timesofindia.indiatimes.com",
+  "yahoo"
  ],
  "recent_shapes": [
-  "stat_first",
   "cold_open",
-  "contrarian"
+  "contrarian",
+  "react_split"
  ],
  "recent_photo_ids": [
-  4329870,
-  2067689,
-  29827717,
   18959174,
   31331380,
   31204632,
   7005685,
   35844840,
   6345327,
-  8652199
+  8652199,
+  6532602,
+  7005050,
+  11329652
  ],
  "photo_vault": [
   {
@@ -623,6 +625,15 @@
    "ts": 1796398825
   },
   {
+   "id": 6532602,
+   "url": "https://images.pexels.com/photos/6532602/pexels-photo-6532602.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Nataliya Vaitkevich",
+   "appeal": 0.627,
+   "ts": 1796738209
+  },
+  {
    "id": 12718977,
    "url": "https://images.pexels.com/photos/12718977/pexels-photo-12718977.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
    "w": 867,
@@ -651,10 +662,10 @@
   }
  ],
  "recent_personas": [
-  "riya",
-  "dev"
+  "dev",
+  "meera"
  ],
- "post_counter": 213,
+ "post_counter": 214,
  "category_days": {
   "2026-12-02": {
    "movies": 1,
@@ -681,22 +692,27 @@
    "viral": 1
   },
   "2026-12-08": {
-   "movies": 1
+   "movies": 1,
+   "music": 1
   }
  },
  "bengali_date": "2026-12-08",
  "bengali_count": 0,
  "recent_first_words": [
-  "ranveer",
   "right",
-  "everyone"
+  "everyone",
+  "drop"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-08",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796730998
+ "recent_hooks": [
+  "vote_fire"
+ ],
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
