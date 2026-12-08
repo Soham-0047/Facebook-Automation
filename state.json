@@ -211,7 +211,8 @@
   "3d6a6ee4d50e18a55516a0248b081e85",
   "7058f1b43e7dee00e66eaa7b6c8769bc",
   "b43d701e4f76ea03c8f3c2354ae7dd3f",
-  "7b8f5dace0c04e01a9cd843e924ae5f8"
+  "7b8f5dace0c04e01a9cd843e924ae5f8",
+  "f316ebdcb68adf5ccfe4c20cf94e7faf"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -425,28 +426,28 @@
   "final golden globes nominations predictions the odyssey chases history as robert pattinson eyes a rare film hat trick",
   "fortnite breaks world record after more than 19 million players tune in to drake s out of time concert",
   "ranveer hugs rashmika bonds with j balvin at abu dhabi f1 grand prix 2026",
-  "american choir s rendition of 500 year old indian song in swiss church racks up 5m views on youtube"
+  "american choir s rendition of 500 year old indian song in swiss church racks up 5m views on youtube",
+  "harry potter s1 final trailer makers tease first glimpse of voldemort with janet mcteer more"
  ],
- "last_post_ts": 1796647291.5019433,
+ "last_post_ts": 1796696715.9516494,
  "recent_categories": [
-  "viral",
   "movies",
   "gaming",
   "movies",
-  "viral"
+  "viral",
+  "movies"
  ],
  "recent_domains": [
-  "ign.com",
   "timesofindia.indiatimes.com",
-  "abcnews.com"
+  "abcnews.com",
+  "timesofindia.indiatimes.com"
  ],
  "recent_shapes": [
-  "listicle",
   "stat_first",
-  "cold_open"
+  "cold_open",
+  "contrarian"
  ],
  "recent_photo_ids": [
-  38691355,
   4329870,
   2067689,
   29827717,
@@ -455,7 +456,8 @@
   31204632,
   7005685,
   35844840,
-  6345327
+  6345327,
+  8652199
  ],
  "photo_vault": [
   {
@@ -492,7 +494,7 @@
    "h": 1300,
    "photographer": "hello aesthe",
    "appeal": 0.682,
-   "ts": 1795864957
+   "ts": 1796696710
   },
   {
    "id": 12810653,
@@ -546,7 +548,7 @@
    "h": 1300,
    "photographer": "hello aesthe",
    "appeal": 0.655,
-   "ts": 1795864957
+   "ts": 1796696710
   },
   {
    "id": 12377483,
@@ -564,7 +566,7 @@
    "h": 1300,
    "photographer": "Sami TÜRK",
    "appeal": 0.653,
-   "ts": 1795864957
+   "ts": 1796696710
   },
   {
    "id": 12718976,
@@ -649,14 +651,11 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "riya"
+  "riya",
+  "dev"
  ],
- "post_counter": 212,
+ "post_counter": 213,
  "category_days": {
-  "2026-12-01": {
-   "gaming": 1
-  },
   "2026-12-02": {
    "movies": 1,
    "gaming": 1
@@ -680,21 +679,28 @@
   "2026-12-07": {
    "movies": 1,
    "viral": 1
+  },
+  "2026-12-08": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-07",
+ "bengali_date": "2026-12-08",
  "bengali_count": 0,
  "recent_first_words": [
-  "fortnite",
   "ranveer",
-  "right"
+  "right",
+  "everyone"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-07",
- "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796676844
+ "follow_cta_date": "2026-12-08",
+ "follow_ctas_today": 0,
+ "recent_hooks": [
+  "vote_emoji"
+ ],
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
