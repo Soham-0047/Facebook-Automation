@@ -213,7 +213,8 @@
   "b43d701e4f76ea03c8f3c2354ae7dd3f",
   "7b8f5dace0c04e01a9cd843e924ae5f8",
   "f316ebdcb68adf5ccfe4c20cf94e7faf",
-  "99f135248afe362c7165eeb72560f607"
+  "99f135248afe362c7165eeb72560f607",
+  "290381510b383570c10b6f3f0fe5506a"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -429,29 +430,28 @@
   "ranveer hugs rashmika bonds with j balvin at abu dhabi f1 grand prix 2026",
   "american choir s rendition of 500 year old indian song in swiss church racks up 5m views on youtube",
   "harry potter s1 final trailer makers tease first glimpse of voldemort with janet mcteer more",
-  "grammys 2026 the hottest looks from the red carpet at music s biggest awards"
+  "grammys 2026 the hottest looks from the red carpet at music s biggest awards",
+  "gta 6 is adam silver s new obsession nba commissioner also talks betting l a lakers deal expansion"
  ],
- "last_post_ts": 1796738219.6459575,
+ "last_post_ts": 1796773250.3984566,
  "recent_categories": [
-  "gaming",
   "movies",
   "viral",
   "movies",
-  "music"
+  "music",
+  "gaming"
  ],
  "recent_domains": [
-  "abcnews.com",
   "timesofindia.indiatimes.com",
-  "yahoo"
+  "yahoo",
+  "deadline.com"
  ],
  "recent_shapes": [
-  "cold_open",
   "contrarian",
-  "react_split"
+  "react_split",
+  "receipts"
  ],
  "recent_photo_ids": [
-  18959174,
-  31331380,
   31204632,
   7005685,
   35844840,
@@ -459,7 +459,9 @@
   8652199,
   6532602,
   7005050,
-  11329652
+  11329652,
+  41299182,
+  15442518
  ],
  "photo_vault": [
   {
@@ -469,7 +471,7 @@
    "h": 1300,
    "photographer": "Hugo Guillemard",
    "appeal": 0.711,
-   "ts": 1795897547
+   "ts": 1796773246
   },
   {
    "id": 7005685,
@@ -662,15 +664,11 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "meera"
+  "meera",
+  "arjun"
  ],
- "post_counter": 214,
+ "post_counter": 215,
  "category_days": {
-  "2026-12-02": {
-   "movies": 1,
-   "gaming": 1
-  },
   "2026-12-03": {
    "movies": 1,
    "music": 1
@@ -694,21 +692,26 @@
   "2026-12-08": {
    "movies": 1,
    "music": 1
+  },
+  "2026-12-09": {
+   "gaming": 1
   }
  },
- "bengali_date": "2026-12-08",
- "bengali_count": 0,
+ "bengali_date": "2026-12-09",
+ "bengali_count": 1,
  "recent_first_words": [
-  "right",
   "everyone",
-  "drop"
+  "drop",
+  "the"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-08",
- "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796758706
+ "follow_cta_date": "2026-12-09",
+ "follow_ctas_today": 1,
+ "recent_formats": [
+  "square",
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
