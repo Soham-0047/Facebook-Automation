@@ -215,7 +215,8 @@
   "f316ebdcb68adf5ccfe4c20cf94e7faf",
   "99f135248afe362c7165eeb72560f607",
   "290381510b383570c10b6f3f0fe5506a",
-  "f311ceb6788853f0fca1759bd7d53635"
+  "f311ceb6788853f0fca1759bd7d53635",
+  "896bac43bbf62d3a3bf9e0f91b7b0cd7"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -433,29 +434,28 @@
   "harry potter s1 final trailer makers tease first glimpse of voldemort with janet mcteer more",
   "grammys 2026 the hottest looks from the red carpet at music s biggest awards",
   "gta 6 is adam silver s new obsession nba commissioner also talks betting l a lakers deal expansion",
-  "you deserve each other trailer penn badgley and meghann fahy play fiancées desperate to break up in amazon mgm s rom com"
+  "you deserve each other trailer penn badgley and meghann fahy play fiancées desperate to break up in amazon mgm s rom com",
+  "google reveals canada s top trending searches of 2026 from the fifa world cup to taylor swift s wedding"
  ],
- "last_post_ts": 1796831835.640328,
+ "last_post_ts": 1796873142.4083266,
  "recent_categories": [
-  "viral",
   "movies",
   "music",
   "gaming",
-  "movies"
+  "movies",
+  "sports"
  ],
  "recent_domains": [
-  "yahoo",
   "deadline.com",
-  "variety.com"
+  "variety.com",
+  "todocanada"
  ],
  "recent_shapes": [
-  "react_split",
   "receipts",
-  "stat_first"
+  "stat_first",
+  "hot_take"
  ],
  "recent_photo_ids": [
-  7005685,
-  35844840,
   6345327,
   8652199,
   6532602,
@@ -463,7 +463,9 @@
   11329652,
   41299182,
   15442518,
-  8652476
+  8652476,
+  35777526,
+  35777518
  ],
  "photo_vault": [
   {
@@ -666,15 +668,11 @@
   }
  ],
  "recent_personas": [
-  "arjun",
-  "kabir"
+  "kabir",
+  "arjun"
  ],
- "post_counter": 216,
+ "post_counter": 217,
  "category_days": {
-  "2026-12-03": {
-   "movies": 1,
-   "music": 1
-  },
   "2026-12-04": {
    "gaming": 2,
    "movies": 1
@@ -698,21 +696,26 @@
   "2026-12-09": {
    "gaming": 1,
    "movies": 1
+  },
+  "2026-12-10": {
+   "sports": 1
   }
  },
- "bengali_date": "2026-12-09",
+ "bengali_date": "2026-12-10",
  "bengali_count": 1,
  "recent_first_words": [
-  "drop",
   "the",
-  "jan"
+  "jan",
+  "can't"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-09",
- "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796855769
+ "follow_cta_date": "2026-12-10",
+ "follow_ctas_today": 0,
+ "recent_formats": [
+  "portrait",
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
