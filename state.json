@@ -216,7 +216,8 @@
   "99f135248afe362c7165eeb72560f607",
   "290381510b383570c10b6f3f0fe5506a",
   "f311ceb6788853f0fca1759bd7d53635",
-  "896bac43bbf62d3a3bf9e0f91b7b0cd7"
+  "896bac43bbf62d3a3bf9e0f91b7b0cd7",
+  "65cc4647957e0db538bc6dafc9dcda38"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -435,28 +436,28 @@
   "grammys 2026 the hottest looks from the red carpet at music s biggest awards",
   "gta 6 is adam silver s new obsession nba commissioner also talks betting l a lakers deal expansion",
   "you deserve each other trailer penn badgley and meghann fahy play fiancées desperate to break up in amazon mgm s rom com",
-  "google reveals canada s top trending searches of 2026 from the fifa world cup to taylor swift s wedding"
+  "google reveals canada s top trending searches of 2026 from the fifa world cup to taylor swift s wedding",
+  "a knight of the seven kingdoms sets season 2 release date unveils first look at the red widow"
  ],
- "last_post_ts": 1796873142.4083266,
+ "last_post_ts": 1796924643.9032564,
  "recent_categories": [
-  "movies",
   "music",
   "gaming",
   "movies",
-  "sports"
+  "sports",
+  "movies"
  ],
  "recent_domains": [
-  "deadline.com",
   "variety.com",
-  "todocanada"
+  "todocanada",
+  "deadline.com"
  ],
  "recent_shapes": [
-  "receipts",
   "stat_first",
-  "hot_take"
+  "hot_take",
+  "react_split"
  ],
  "recent_photo_ids": [
-  6345327,
   8652199,
   6532602,
   7005050,
@@ -465,7 +466,8 @@
   15442518,
   8652476,
   35777526,
-  35777518
+  35777518,
+  34084882
  ],
  "photo_vault": [
   {
@@ -574,7 +576,7 @@
    "h": 1300,
    "photographer": "Sami TÜRK",
    "appeal": 0.653,
-   "ts": 1796831831
+   "ts": 1796924639
   },
   {
    "id": 12718976,
@@ -668,10 +670,10 @@
   }
  ],
  "recent_personas": [
-  "kabir",
-  "arjun"
+  "arjun",
+  "ananya"
  ],
- "post_counter": 217,
+ "post_counter": 218,
  "category_days": {
   "2026-12-04": {
    "gaming": 2,
@@ -698,22 +700,27 @@
    "movies": 1
   },
   "2026-12-10": {
-   "sports": 1
+   "sports": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-10",
  "bengali_count": 1,
  "recent_first_words": [
-  "the",
   "jan",
-  "can't"
+  "can't",
+  "drop"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-10",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796916573
+ "recent_hooks": [
+  "tag_friend"
+ ],
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
