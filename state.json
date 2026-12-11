@@ -217,7 +217,8 @@
   "290381510b383570c10b6f3f0fe5506a",
   "f311ceb6788853f0fca1759bd7d53635",
   "896bac43bbf62d3a3bf9e0f91b7b0cd7",
-  "65cc4647957e0db538bc6dafc9dcda38"
+  "65cc4647957e0db538bc6dafc9dcda38",
+  "ce17e0aa998dba53270b187a9a055207"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -437,28 +438,28 @@
   "gta 6 is adam silver s new obsession nba commissioner also talks betting l a lakers deal expansion",
   "you deserve each other trailer penn badgley and meghann fahy play fiancées desperate to break up in amazon mgm s rom com",
   "google reveals canada s top trending searches of 2026 from the fifa world cup to taylor swift s wedding",
-  "a knight of the seven kingdoms sets season 2 release date unveils first look at the red widow"
+  "a knight of the seven kingdoms sets season 2 release date unveils first look at the red widow",
+  "bioshock remake announced launching in 2028"
  ],
- "last_post_ts": 1796924643.9032564,
+ "last_post_ts": 1796968920.250976,
  "recent_categories": [
-  "music",
   "gaming",
   "movies",
   "sports",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "variety.com",
   "todocanada",
-  "deadline.com"
+  "deadline.com",
+  "gamespot.com"
  ],
  "recent_shapes": [
-  "stat_first",
   "hot_take",
-  "react_split"
+  "react_split",
+  "cold_open"
  ],
  "recent_photo_ids": [
-  8652199,
   6532602,
   7005050,
   11329652,
@@ -467,7 +468,8 @@
   8652476,
   35777526,
   35777518,
-  34084882
+  34084882,
+  9821830
  ],
  "photo_vault": [
   {
@@ -540,7 +542,7 @@
    "h": 1300,
    "photographer": "Anastasia  Shuraeva",
    "appeal": 0.661,
-   "ts": 1796209383
+   "ts": 1796968915
   },
   {
    "id": 18573163,
@@ -567,7 +569,7 @@
    "h": 1300,
    "photographer": "Imthiyaz Syed",
    "appeal": 0.654,
-   "ts": 1796356476
+   "ts": 1796968915
   },
   {
    "id": 34084882,
@@ -666,19 +668,15 @@
    "h": 1300,
    "photographer": "Matheus Bertelli",
    "appeal": 0.62,
-   "ts": 1796356476
+   "ts": 1796968915
   }
  ],
  "recent_personas": [
-  "arjun",
+  "ananya",
   "ananya"
  ],
- "post_counter": 218,
+ "post_counter": 219,
  "category_days": {
-  "2026-12-04": {
-   "gaming": 2,
-   "movies": 1
-  },
   "2026-12-05": {
    "movies": 1,
    "viral": 1
@@ -702,21 +700,28 @@
   "2026-12-10": {
    "sports": 1,
    "movies": 1
+  },
+  "2026-12-11": {
+   "gaming": 1
   }
  },
- "bengali_date": "2026-12-10",
- "bengali_count": 1,
+ "bengali_date": "2026-12-11",
+ "bengali_count": 0,
  "recent_first_words": [
-  "jan",
   "can't",
-  "drop"
+  "drop",
+  "okay"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-10",
- "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1796948698
+ "follow_cta_date": "2026-12-11",
+ "follow_ctas_today": 1,
+ "recent_hooks": [
+  "hot_or_not"
+ ],
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
