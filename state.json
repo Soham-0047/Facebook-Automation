@@ -218,7 +218,8 @@
   "f311ceb6788853f0fca1759bd7d53635",
   "896bac43bbf62d3a3bf9e0f91b7b0cd7",
   "65cc4647957e0db538bc6dafc9dcda38",
-  "ce17e0aa998dba53270b187a9a055207"
+  "ce17e0aa998dba53270b187a9a055207",
+  "222b535c54e5e609c2b219d10b3934a8"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -439,29 +440,28 @@
   "you deserve each other trailer penn badgley and meghann fahy play fiancées desperate to break up in amazon mgm s rom com",
   "google reveals canada s top trending searches of 2026 from the fifa world cup to taylor swift s wedding",
   "a knight of the seven kingdoms sets season 2 release date unveils first look at the red widow",
-  "bioshock remake announced launching in 2028"
+  "bioshock remake announced launching in 2028",
+  "netflix lands fifa men s world cup streaming rights for 2030 and 2034 for almost 4 billion"
  ],
- "last_post_ts": 1796968920.250976,
+ "last_post_ts": 1797015637.8993938,
  "recent_categories": [
-  "gaming",
   "movies",
   "sports",
   "movies",
-  "gaming"
+  "gaming",
+  "sports"
  ],
  "recent_domains": [
-  "todocanada",
   "deadline.com",
-  "gamespot.com"
+  "gamespot.com",
+  "variety.com"
  ],
  "recent_shapes": [
-  "hot_take",
   "react_split",
-  "cold_open"
+  "cold_open",
+  "listicle"
  ],
  "recent_photo_ids": [
-  6532602,
-  7005050,
   11329652,
   41299182,
   15442518,
@@ -469,7 +469,9 @@
   35777526,
   35777518,
   34084882,
-  9821830
+  9821830,
+  4329870,
+  6789626
  ],
  "photo_vault": [
   {
@@ -596,7 +598,7 @@
    "h": 1300,
    "photographer": "Fabio Lange",
    "appeal": 0.65,
-   "ts": 1796503560
+   "ts": 1797015632
   },
   {
    "id": 12718989,
@@ -623,7 +625,7 @@
    "h": 1300,
    "photographer": "cottonbro studio",
    "appeal": 0.637,
-   "ts": 1796503560
+   "ts": 1797015640
   },
   {
    "id": 9972647,
@@ -673,14 +675,10 @@
  ],
  "recent_personas": [
   "ananya",
-  "ananya"
+  "meera"
  ],
- "post_counter": 219,
+ "post_counter": 220,
  "category_days": {
-  "2026-12-05": {
-   "movies": 1,
-   "viral": 1
-  },
   "2026-12-06": {
    "movies": 1,
    "gaming": 1
@@ -703,21 +701,26 @@
   },
   "2026-12-11": {
    "gaming": 1
+  },
+  "2026-12-12": {
+   "sports": 1
   }
  },
- "bengali_date": "2026-12-11",
- "bengali_count": 0,
+ "bengali_date": "2026-12-12",
+ "bengali_count": 1,
  "recent_first_words": [
-  "can't",
   "drop",
-  "okay"
+  "okay",
+  "netflix"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-11",
- "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797007025
+ "follow_cta_date": "2026-12-12",
+ "follow_ctas_today": 0,
+ "recent_formats": [
+  "portrait",
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
