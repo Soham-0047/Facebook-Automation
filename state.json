@@ -220,7 +220,8 @@
   "65cc4647957e0db538bc6dafc9dcda38",
   "ce17e0aa998dba53270b187a9a055207",
   "222b535c54e5e609c2b219d10b3934a8",
-  "e5a2c05467c1c7e70086e90efd85fcbb"
+  "e5a2c05467c1c7e70086e90efd85fcbb",
+  "52004c830ad1cb1926d895c1773cbddc"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -443,28 +444,28 @@
   "a knight of the seven kingdoms sets season 2 release date unveils first look at the red widow",
   "bioshock remake announced launching in 2028",
   "netflix lands fifa men s world cup streaming rights for 2030 and 2034 for almost 4 billion",
-  "netflix show starring oscar winning actress films on staten island"
+  "netflix show starring oscar winning actress films on staten island",
+  "gotye sues doechii for 10million over alleged unauthorised sample on anxiety"
  ],
- "last_post_ts": 1797055199.4332185,
+ "last_post_ts": 1797097446.8682075,
  "recent_categories": [
-  "sports",
   "movies",
   "gaming",
   "sports",
-  "movies"
+  "movies",
+  "music"
  ],
  "recent_domains": [
-  "gamespot.com",
   "variety.com",
-  "silive.com"
+  "silive.com",
+  "nme.com"
  ],
  "recent_shapes": [
-  "cold_open",
   "listicle",
-  "stat_first"
+  "stat_first",
+  "mini_story"
  ],
  "recent_photo_ids": [
-  41299182,
   15442518,
   8652476,
   35777526,
@@ -473,7 +474,8 @@
   9821830,
   4329870,
   6789626,
-  3709371
+  3709371,
+  7005685
  ],
  "photo_vault": [
   {
@@ -492,7 +494,7 @@
    "h": 1300,
    "photographer": "RDNE Stock project",
    "appeal": 0.695,
-   "ts": 1796647284
+   "ts": 1797097442
   },
   {
    "id": 33568244,
@@ -676,10 +678,10 @@
   }
  ],
  "recent_personas": [
-  "meera",
-  "dev"
+  "dev",
+  "riya"
  ],
- "post_counter": 221,
+ "post_counter": 222,
  "category_days": {
   "2026-12-06": {
    "movies": 1,
@@ -706,22 +708,24 @@
   },
   "2026-12-12": {
    "sports": 1,
-   "movies": 1
+   "movies": 1,
+   "music": 1
   }
  },
  "bengali_date": "2026-12-12",
  "bengali_count": 1,
  "recent_first_words": [
-  "okay",
   "netflix",
-  "the"
+  "the",
+  "gotye"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-12",
- "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797090127
+ "follow_ctas_today": 1,
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
