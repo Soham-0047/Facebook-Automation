@@ -219,7 +219,8 @@
   "896bac43bbf62d3a3bf9e0f91b7b0cd7",
   "65cc4647957e0db538bc6dafc9dcda38",
   "ce17e0aa998dba53270b187a9a055207",
-  "222b535c54e5e609c2b219d10b3934a8"
+  "222b535c54e5e609c2b219d10b3934a8",
+  "e5a2c05467c1c7e70086e90efd85fcbb"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -441,28 +442,28 @@
   "google reveals canada s top trending searches of 2026 from the fifa world cup to taylor swift s wedding",
   "a knight of the seven kingdoms sets season 2 release date unveils first look at the red widow",
   "bioshock remake announced launching in 2028",
-  "netflix lands fifa men s world cup streaming rights for 2030 and 2034 for almost 4 billion"
+  "netflix lands fifa men s world cup streaming rights for 2030 and 2034 for almost 4 billion",
+  "netflix show starring oscar winning actress films on staten island"
  ],
- "last_post_ts": 1797015637.8993938,
+ "last_post_ts": 1797055199.4332185,
  "recent_categories": [
-  "movies",
   "sports",
   "movies",
   "gaming",
-  "sports"
+  "sports",
+  "movies"
  ],
  "recent_domains": [
-  "deadline.com",
   "gamespot.com",
-  "variety.com"
+  "variety.com",
+  "silive.com"
  ],
  "recent_shapes": [
-  "react_split",
   "cold_open",
-  "listicle"
+  "listicle",
+  "stat_first"
  ],
  "recent_photo_ids": [
-  11329652,
   41299182,
   15442518,
   8652476,
@@ -471,7 +472,8 @@
   34084882,
   9821830,
   4329870,
-  6789626
+  6789626,
+  3709371
  ],
  "photo_vault": [
   {
@@ -674,10 +676,10 @@
   }
  ],
  "recent_personas": [
-  "ananya",
-  "meera"
+  "meera",
+  "dev"
  ],
- "post_counter": 220,
+ "post_counter": 221,
  "category_days": {
   "2026-12-06": {
    "movies": 1,
@@ -703,22 +705,24 @@
    "gaming": 1
   },
   "2026-12-12": {
-   "sports": 1
+   "sports": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-12",
  "bengali_count": 1,
  "recent_first_words": [
-  "drop",
   "okay",
-  "netflix"
+  "netflix",
+  "the"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-12",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797035961
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
