@@ -221,7 +221,8 @@
   "ce17e0aa998dba53270b187a9a055207",
   "222b535c54e5e609c2b219d10b3934a8",
   "e5a2c05467c1c7e70086e90efd85fcbb",
-  "52004c830ad1cb1926d895c1773cbddc"
+  "52004c830ad1cb1926d895c1773cbddc",
+  "fcf2772a6f264cad5016d02ed7698050"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -445,37 +446,38 @@
   "bioshock remake announced launching in 2028",
   "netflix lands fifa men s world cup streaming rights for 2030 and 2034 for almost 4 billion",
   "netflix show starring oscar winning actress films on staten island",
-  "gotye sues doechii for 10million over alleged unauthorised sample on anxiety"
+  "gotye sues doechii for 10million over alleged unauthorised sample on anxiety",
+  "justin timberlake details britney spears breakup admits he should ve asked more questions about janet jackson super bowl fallout in docuseries the hollywood reporter"
  ],
- "last_post_ts": 1797097446.8682075,
+ "last_post_ts": 1797137164.2126868,
  "recent_categories": [
-  "movies",
   "gaming",
   "sports",
   "movies",
-  "music"
+  "music",
+  "movies"
  ],
  "recent_domains": [
-  "variety.com",
   "silive.com",
-  "nme.com"
+  "nme.com",
+  "hollywoodreporter.com"
  ],
  "recent_shapes": [
-  "listicle",
   "stat_first",
-  "mini_story"
+  "mini_story",
+  "cold_open"
  ],
  "recent_photo_ids": [
-  15442518,
-  8652476,
-  35777526,
   35777518,
   34084882,
   9821830,
   4329870,
   6789626,
   3709371,
-  7005685
+  7005685,
+  20115760,
+  29132866,
+  35442235
  ],
  "photo_vault": [
   {
@@ -678,15 +680,11 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "riya"
+  "riya",
+  "dev"
  ],
- "post_counter": 222,
+ "post_counter": 223,
  "category_days": {
-  "2026-12-06": {
-   "movies": 1,
-   "gaming": 1
-  },
   "2026-12-07": {
    "movies": 1,
    "viral": 1
@@ -710,21 +708,25 @@
    "sports": 1,
    "movies": 1,
    "music": 1
+  },
+  "2026-12-13": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-12",
- "bengali_count": 1,
+ "bengali_date": "2026-12-13",
+ "bengali_count": 0,
  "recent_first_words": [
-  "netflix",
   "the",
-  "gotye"
+  "gotye",
+  "right"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-12",
- "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797117254
+ "follow_cta_date": "2026-12-13",
+ "follow_ctas_today": 0,
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
