@@ -224,7 +224,8 @@
   "52004c830ad1cb1926d895c1773cbddc",
   "fcf2772a6f264cad5016d02ed7698050",
   "f40a9d77506ee8516c6fc8f75183fb40",
-  "869931929a4124e1dc410409e4445ad2"
+  "869931929a4124e1dc410409e4445ad2",
+  "4600ac89982e58eb2622986070c247da"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -451,37 +452,38 @@
   "gotye sues doechii for 10million over alleged unauthorised sample on anxiety",
   "justin timberlake details britney spears breakup admits he should ve asked more questions about janet jackson super bowl fallout in docuseries the hollywood reporter",
   "salman khan s monster teaser leak grabs attention viral video sparks ai speculation among fans",
-  "even in the studio for many of us it was kept as a big secret cdpr is still a little giddy about about lady gaga s inclusion in the witcher 4"
+  "even in the studio for many of us it was kept as a big secret cdpr is still a little giddy about about lady gaga s inclusion in the witcher 4",
+  "super mario galaxy movie helps universal reach a box office milestone for only the second time"
  ],
- "last_post_ts": 1797220458.0124807,
+ "last_post_ts": 1797273146.329104,
  "recent_categories": [
-  "movies",
   "music",
   "movies",
   "viral",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "hollywoodreporter.com",
   "etvbharat",
-  "pcgamer.com"
+  "pcgamer.com",
+  "gamespot.com"
  ],
  "recent_shapes": [
-  "cold_open",
   "question_hook",
-  "contrarian"
+  "contrarian",
+  "hot_take"
  ],
  "recent_photo_ids": [
-  9821830,
-  4329870,
-  6789626,
-  3709371,
   7005685,
   20115760,
   29132866,
   35442235,
   33568244,
-  8652199
+  8652199,
+  12718976,
+  12719135,
+  12718977,
+  12719126
  ],
  "photo_vault": [
   {
@@ -536,7 +538,7 @@
    "h": 1300,
    "photographer": "ROMAN ODINTSOV",
    "appeal": 0.666,
-   "ts": 1795815037
+   "ts": 1797273148
   },
   {
    "id": 16118362,
@@ -599,7 +601,7 @@
    "h": 1300,
    "photographer": "ROMAN ODINTSOV",
    "appeal": 0.651,
-   "ts": 1795815031
+   "ts": 1797273139
   },
   {
    "id": 4329870,
@@ -617,7 +619,7 @@
    "h": 1300,
    "photographer": "ROMAN ODINTSOV",
    "appeal": 0.648,
-   "ts": 1795985130
+   "ts": 1797273148
   },
   {
    "id": 18660132,
@@ -662,7 +664,7 @@
    "h": 1300,
    "photographer": "ROMAN ODINTSOV",
    "appeal": 0.624,
-   "ts": 1795985130
+   "ts": 1797273139
   },
   {
    "id": 7562427,
@@ -684,15 +686,11 @@
   }
  ],
  "recent_personas": [
-  "arjun",
-  "dev"
+  "dev",
+  "arjun"
  ],
- "post_counter": 225,
+ "post_counter": 226,
  "category_days": {
-  "2026-12-08": {
-   "movies": 1,
-   "music": 1
-  },
   "2026-12-09": {
    "gaming": 1,
    "movies": 1
@@ -715,21 +713,29 @@
   },
   "2026-12-14": {
    "movies": 1
+  },
+  "2026-12-15": {
+   "gaming": 1
   }
  },
- "bengali_date": "2026-12-14",
- "bengali_count": 0,
+ "bengali_date": "2026-12-15",
+ "bengali_count": 1,
  "recent_first_words": [
-  "right",
   "did",
-  "everyone"
+  "everyone",
+  "mario"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-14",
+ "follow_cta_date": "2026-12-15",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797263600
+ "recent_hooks": [
+  "vote_emoji"
+ ],
+ "recent_formats": [
+  "portrait",
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
