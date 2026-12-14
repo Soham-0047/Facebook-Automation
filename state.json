@@ -223,7 +223,8 @@
   "e5a2c05467c1c7e70086e90efd85fcbb",
   "52004c830ad1cb1926d895c1773cbddc",
   "fcf2772a6f264cad5016d02ed7698050",
-  "f40a9d77506ee8516c6fc8f75183fb40"
+  "f40a9d77506ee8516c6fc8f75183fb40",
+  "869931929a4124e1dc410409e4445ad2"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -449,28 +450,28 @@
   "netflix show starring oscar winning actress films on staten island",
   "gotye sues doechii for 10million over alleged unauthorised sample on anxiety",
   "justin timberlake details britney spears breakup admits he should ve asked more questions about janet jackson super bowl fallout in docuseries the hollywood reporter",
-  "salman khan s monster teaser leak grabs attention viral video sparks ai speculation among fans"
+  "salman khan s monster teaser leak grabs attention viral video sparks ai speculation among fans",
+  "even in the studio for many of us it was kept as a big secret cdpr is still a little giddy about about lady gaga s inclusion in the witcher 4"
  ],
- "last_post_ts": 1797181264.0925488,
+ "last_post_ts": 1797220458.0124807,
  "recent_categories": [
-  "sports",
   "movies",
   "music",
   "movies",
-  "viral"
+  "viral",
+  "movies"
  ],
  "recent_domains": [
-  "nme.com",
   "hollywoodreporter.com",
-  "etvbharat"
+  "etvbharat",
+  "pcgamer.com"
  ],
  "recent_shapes": [
-  "mini_story",
   "cold_open",
-  "question_hook"
+  "question_hook",
+  "contrarian"
  ],
  "recent_photo_ids": [
-  34084882,
   9821830,
   4329870,
   6789626,
@@ -479,7 +480,8 @@
   20115760,
   29132866,
   35442235,
-  33568244
+  33568244,
+  8652199
  ],
  "photo_vault": [
   {
@@ -516,7 +518,7 @@
    "h": 1300,
    "photographer": "hello aesthe",
    "appeal": 0.682,
-   "ts": 1796696710
+   "ts": 1797220452
   },
   {
    "id": 12810653,
@@ -570,7 +572,7 @@
    "h": 1300,
    "photographer": "hello aesthe",
    "appeal": 0.655,
-   "ts": 1796831831
+   "ts": 1797220452
   },
   {
    "id": 12377483,
@@ -682,15 +684,11 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "arjun"
+  "arjun",
+  "dev"
  ],
- "post_counter": 224,
+ "post_counter": 225,
  "category_days": {
-  "2026-12-07": {
-   "movies": 1,
-   "viral": 1
-  },
   "2026-12-08": {
    "movies": 1,
    "music": 1
@@ -714,21 +712,25 @@
   "2026-12-13": {
    "movies": 1,
    "viral": 1
+  },
+  "2026-12-14": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-13",
+ "bengali_date": "2026-12-14",
  "bengali_count": 0,
  "recent_first_words": [
-  "gotye",
   "right",
-  "did"
+  "did",
+  "everyone"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-13",
+ "follow_cta_date": "2026-12-14",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797202678
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
