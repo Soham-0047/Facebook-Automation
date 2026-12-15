@@ -225,7 +225,8 @@
   "fcf2772a6f264cad5016d02ed7698050",
   "f40a9d77506ee8516c6fc8f75183fb40",
   "869931929a4124e1dc410409e4445ad2",
-  "4600ac89982e58eb2622986070c247da"
+  "4600ac89982e58eb2622986070c247da",
+  "ea33b82f269415dfe69f12262940240b"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -453,25 +454,26 @@
   "justin timberlake details britney spears breakup admits he should ve asked more questions about janet jackson super bowl fallout in docuseries the hollywood reporter",
   "salman khan s monster teaser leak grabs attention viral video sparks ai speculation among fans",
   "even in the studio for many of us it was kept as a big secret cdpr is still a little giddy about about lady gaga s inclusion in the witcher 4",
-  "super mario galaxy movie helps universal reach a box office milestone for only the second time"
+  "super mario galaxy movie helps universal reach a box office milestone for only the second time",
+  "shah rukh khan unveils action packed trailer for king"
  ],
- "last_post_ts": 1797273146.329104,
+ "last_post_ts": 1797329576.7695758,
  "recent_categories": [
-  "music",
   "movies",
   "viral",
   "movies",
-  "gaming"
+  "gaming",
+  "movies"
  ],
  "recent_domains": [
-  "etvbharat",
   "pcgamer.com",
-  "gamespot.com"
+  "gamespot.com",
+  "variety.com"
  ],
  "recent_shapes": [
-  "question_hook",
   "contrarian",
-  "hot_take"
+  "hot_take",
+  "cold_open"
  ],
  "recent_photo_ids": [
   7005685,
@@ -686,10 +688,10 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "arjun"
+  "arjun",
+  "dev"
  ],
- "post_counter": 226,
+ "post_counter": 227,
  "category_days": {
   "2026-12-09": {
    "gaming": 1,
@@ -715,22 +717,21 @@
    "movies": 1
   },
   "2026-12-15": {
-   "gaming": 1
+   "gaming": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-15",
  "bengali_count": 1,
  "recent_first_words": [
-  "did",
   "everyone",
-  "mario"
+  "mario",
+  "okay"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-15",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797306785
+ "last_post_was_special": false
 }
