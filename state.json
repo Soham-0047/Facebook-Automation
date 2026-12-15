@@ -226,7 +226,8 @@
   "f40a9d77506ee8516c6fc8f75183fb40",
   "869931929a4124e1dc410409e4445ad2",
   "4600ac89982e58eb2622986070c247da",
-  "ea33b82f269415dfe69f12262940240b"
+  "ea33b82f269415dfe69f12262940240b",
+  "02f2be6ef0e3268c670c8ee15ea62344"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -455,28 +456,28 @@
   "salman khan s monster teaser leak grabs attention viral video sparks ai speculation among fans",
   "even in the studio for many of us it was kept as a big secret cdpr is still a little giddy about about lady gaga s inclusion in the witcher 4",
   "super mario galaxy movie helps universal reach a box office milestone for only the second time",
-  "shah rukh khan unveils action packed trailer for king"
+  "shah rukh khan unveils action packed trailer for king",
+  "the witcher 4 s matthew lewis discusses his first gaming role and if he s team triss or yennefer"
  ],
- "last_post_ts": 1797329576.7695758,
+ "last_post_ts": 1797374348.817113,
  "recent_categories": [
-  "movies",
   "viral",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "pcgamer.com",
   "gamespot.com",
-  "variety.com"
+  "variety.com",
+  "gamespot.com"
  ],
  "recent_shapes": [
-  "contrarian",
   "hot_take",
-  "cold_open"
+  "cold_open",
+  "receipts"
  ],
  "recent_photo_ids": [
-  7005685,
   20115760,
   29132866,
   35442235,
@@ -485,7 +486,8 @@
   12718976,
   12719135,
   12718977,
-  12719126
+  12719126,
+  19012046
  ],
  "photo_vault": [
   {
@@ -624,6 +626,15 @@
    "ts": 1797273148
   },
   {
+   "id": 19012046,
+   "url": "https://images.pexels.com/photos/19012046/pexels-photo-19012046.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Matheus Bertelli",
+   "appeal": 0.648,
+   "ts": 1797374343
+  },
+  {
    "id": 18660132,
    "url": "https://images.pexels.com/photos/18660132/pexels-photo-18660132.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
    "w": 867,
@@ -660,6 +671,15 @@
    "ts": 1796738209
   },
   {
+   "id": 28993079,
+   "url": "https://images.pexels.com/photos/28993079/pexels-photo-28993079.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Matheus Bertelli",
+   "appeal": 0.625,
+   "ts": 1797374343
+  },
+  {
    "id": 12718977,
    "url": "https://images.pexels.com/photos/12718977/pexels-photo-12718977.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
    "w": 867,
@@ -688,15 +708,11 @@
   }
  ],
  "recent_personas": [
-  "arjun",
-  "dev"
+  "dev",
+  "ananya"
  ],
- "post_counter": 227,
+ "post_counter": 228,
  "category_days": {
-  "2026-12-09": {
-   "gaming": 1,
-   "movies": 1
-  },
   "2026-12-10": {
    "sports": 1,
    "movies": 1
@@ -719,21 +735,25 @@
   "2026-12-15": {
    "gaming": 1,
    "movies": 1
+  },
+  "2026-12-16": {
+   "gaming": 1
   }
  },
- "bengali_date": "2026-12-15",
- "bengali_count": 1,
+ "bengali_date": "2026-12-16",
+ "bengali_count": 0,
  "recent_first_words": [
-  "everyone",
   "mario",
-  "okay"
+  "okay",
+  "just"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-15",
+ "follow_cta_date": "2026-12-16",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797366466
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
