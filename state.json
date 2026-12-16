@@ -227,7 +227,8 @@
   "869931929a4124e1dc410409e4445ad2",
   "4600ac89982e58eb2622986070c247da",
   "ea33b82f269415dfe69f12262940240b",
-  "02f2be6ef0e3268c670c8ee15ea62344"
+  "02f2be6ef0e3268c670c8ee15ea62344",
+  "d4315000bd2762af1765b16937bcffe6"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -457,29 +458,28 @@
   "even in the studio for many of us it was kept as a big secret cdpr is still a little giddy about about lady gaga s inclusion in the witcher 4",
   "super mario galaxy movie helps universal reach a box office milestone for only the second time",
   "shah rukh khan unveils action packed trailer for king",
-  "the witcher 4 s matthew lewis discusses his first gaming role and if he s team triss or yennefer"
+  "the witcher 4 s matthew lewis discusses his first gaming role and if he s team triss or yennefer",
+  "fallout season 3 teaser trailer shows off the series iconic giant robot liberty prime video"
  ],
- "last_post_ts": 1797374348.817113,
+ "last_post_ts": 1797400928.0121086,
  "recent_categories": [
-  "viral",
   "movies",
   "gaming",
   "movies",
-  "gaming"
+  "gaming",
+  "movies"
  ],
  "recent_domains": [
-  "gamespot.com",
   "variety.com",
-  "gamespot.com"
+  "gamespot.com",
+  "space.com"
  ],
  "recent_shapes": [
-  "hot_take",
   "cold_open",
-  "receipts"
+  "receipts",
+  "react_split"
  ],
  "recent_photo_ids": [
-  20115760,
-  29132866,
   35442235,
   33568244,
   8652199,
@@ -487,7 +487,9 @@
   12719135,
   12718977,
   12719126,
-  19012046
+  19012046,
+  17325393,
+  35280153
  ],
  "photo_vault": [
   {
@@ -708,10 +710,10 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "ananya"
+  "ananya",
+  "riya"
  ],
- "post_counter": 228,
+ "post_counter": 229,
  "category_days": {
   "2026-12-10": {
    "sports": 1,
@@ -737,22 +739,25 @@
    "movies": 1
   },
   "2026-12-16": {
-   "gaming": 1
+   "gaming": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-16",
- "bengali_count": 0,
+ "bengali_count": 1,
  "recent_first_words": [
-  "mario",
   "okay",
-  "just"
+  "just",
+  "drop"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-16",
- "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797390074
+ "follow_ctas_today": 1,
+ "recent_formats": [
+  "square",
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
