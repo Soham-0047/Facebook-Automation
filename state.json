@@ -228,7 +228,8 @@
   "4600ac89982e58eb2622986070c247da",
   "ea33b82f269415dfe69f12262940240b",
   "02f2be6ef0e3268c670c8ee15ea62344",
-  "d4315000bd2762af1765b16937bcffe6"
+  "d4315000bd2762af1765b16937bcffe6",
+  "a3699fba5a1163aa406122a4b4591137"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -459,28 +460,28 @@
   "super mario galaxy movie helps universal reach a box office milestone for only the second time",
   "shah rukh khan unveils action packed trailer for king",
   "the witcher 4 s matthew lewis discusses his first gaming role and if he s team triss or yennefer",
-  "fallout season 3 teaser trailer shows off the series iconic giant robot liberty prime video"
+  "fallout season 3 teaser trailer shows off the series iconic giant robot liberty prime video",
+  "grand theft auto 6 s metal radio station cohost vetoed bands one of which may have been avenged sevenfold i hate this f king band"
  ],
- "last_post_ts": 1797400928.0121086,
+ "last_post_ts": 1797429471.0673354,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "variety.com",
   "gamespot.com",
-  "space.com"
+  "space.com",
+  "pcgamer.com"
  ],
  "recent_shapes": [
-  "cold_open",
   "receipts",
-  "react_split"
+  "react_split",
+  "guess_what"
  ],
  "recent_photo_ids": [
-  35442235,
   33568244,
   8652199,
   12718976,
@@ -489,7 +490,8 @@
   12719126,
   19012046,
   17325393,
-  35280153
+  35280153,
+  15442518
  ],
  "photo_vault": [
   {
@@ -710,10 +712,10 @@
   }
  ],
  "recent_personas": [
-  "ananya",
-  "riya"
+  "riya",
+  "kabir"
  ],
- "post_counter": 229,
+ "post_counter": 230,
  "category_days": {
   "2026-12-10": {
    "sports": 1,
@@ -739,23 +741,27 @@
    "movies": 1
   },
   "2026-12-16": {
-   "gaming": 1,
+   "gaming": 2,
    "movies": 1
   }
  },
  "bengali_date": "2026-12-16",
  "bengali_count": 1,
  "recent_first_words": [
-  "okay",
   "just",
-  "drop"
+  "drop",
+  "a"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-16",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797424477
+ "recent_hooks": [
+  "vote_emoji"
+ ],
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
