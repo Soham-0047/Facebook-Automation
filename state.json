@@ -229,7 +229,8 @@
   "ea33b82f269415dfe69f12262940240b",
   "02f2be6ef0e3268c670c8ee15ea62344",
   "d4315000bd2762af1765b16937bcffe6",
-  "a3699fba5a1163aa406122a4b4591137"
+  "a3699fba5a1163aa406122a4b4591137",
+  "755f878eb842cedef2fdbbaed42b38e5"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -461,25 +462,26 @@
   "shah rukh khan unveils action packed trailer for king",
   "the witcher 4 s matthew lewis discusses his first gaming role and if he s team triss or yennefer",
   "fallout season 3 teaser trailer shows off the series iconic giant robot liberty prime video",
-  "grand theft auto 6 s metal radio station cohost vetoed bands one of which may have been avenged sevenfold i hate this f king band"
+  "grand theft auto 6 s metal radio station cohost vetoed bands one of which may have been avenged sevenfold i hate this f king band",
+  "who is pranav bhasin about director whose short we were here is eyeing oscar nomination"
  ],
- "last_post_ts": 1797429471.0673354,
+ "last_post_ts": 1797455850.6529706,
  "recent_categories": [
-  "gaming",
   "movies",
   "gaming",
   "movies",
-  "gaming"
+  "gaming",
+  "movies"
  ],
  "recent_domains": [
-  "gamespot.com",
   "space.com",
-  "pcgamer.com"
+  "pcgamer.com",
+  "timesofindia.indiatimes.com"
  ],
  "recent_shapes": [
-  "receipts",
   "react_split",
-  "guess_what"
+  "guess_what",
+  "question_hook"
  ],
  "recent_photo_ids": [
   33568244,
@@ -712,15 +714,11 @@
   }
  ],
  "recent_personas": [
-  "riya",
-  "kabir"
+  "kabir",
+  "arjun"
  ],
- "post_counter": 230,
+ "post_counter": 231,
  "category_days": {
-  "2026-12-10": {
-   "sports": 1,
-   "movies": 1
-  },
   "2026-12-11": {
    "gaming": 1
   },
@@ -743,21 +741,22 @@
   "2026-12-16": {
    "gaming": 2,
    "movies": 1
+  },
+  "2026-12-17": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-16",
- "bengali_count": 1,
+ "bengali_date": "2026-12-17",
+ "bengali_count": 0,
  "recent_first_words": [
-  "just",
   "drop",
-  "a"
+  "a",
+  "who"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-16",
- "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797444552
+ "follow_cta_date": "2026-12-17",
+ "follow_ctas_today": 0,
+ "last_post_was_special": false
 }
