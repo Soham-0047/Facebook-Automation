@@ -232,7 +232,8 @@
   "a3699fba5a1163aa406122a4b4591137",
   "755f878eb842cedef2fdbbaed42b38e5",
   "a774612c0f9ff109d6732504f68ca9aa",
-  "7fe2b04925272eef59e7d3c88e6c108a"
+  "7fe2b04925272eef59e7d3c88e6c108a",
+  "3752956ce197f68a3201d5ce69706dc9"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -467,29 +468,28 @@
   "grand theft auto 6 s metal radio station cohost vetoed bands one of which may have been avenged sevenfold i hate this f king band",
   "who is pranav bhasin about director whose short we were here is eyeing oscar nomination",
   "kore eda hirokazu imanaka kohei and sunada mami go behind arashi s farewell tour in prime video documentary a truly precious opportunity exclusive",
-  "how hbo s harry potter could break spell cast by netflix s nfl christmas"
+  "how hbo s harry potter could break spell cast by netflix s nfl christmas",
+  "avengers doomsday box office collections marvel superhero ensemble has a historic rs 150 cr opening day in india"
  ],
- "last_post_ts": 1797530359.6938748,
+ "last_post_ts": 1797584966.658941,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "music",
-  "viral"
+  "viral",
+  "movies"
  ],
  "recent_domains": [
-  "timesofindia.indiatimes.com",
   "variety.com",
-  "deadline.com"
+  "deadline.com",
+  "pinkvilla"
  ],
  "recent_shapes": [
-  "question_hook",
   "mini_story",
-  "hot_take"
+  "hot_take",
+  "receipts"
  ],
  "recent_photo_ids": [
-  12718977,
-  12719126,
   19012046,
   17325393,
   35280153,
@@ -497,7 +497,9 @@
   41672061,
   4273584,
   38345945,
-  4329870
+  4329870,
+  12810653,
+  38691340
  ],
  "photo_vault": [
   {
@@ -552,7 +554,7 @@
    "h": 1300,
    "photographer": "Adhen Wijaya Kusuma",
    "appeal": 0.673,
-   "ts": 1796470218
+   "ts": 1797584963
   },
   {
    "id": 12719126,
@@ -718,14 +720,11 @@
   }
  ],
  "recent_personas": [
-  "ananya",
-  "kabir"
+  "kabir",
+  "dev"
  ],
- "post_counter": 233,
+ "post_counter": 234,
  "category_days": {
-  "2026-12-11": {
-   "gaming": 1
-  },
   "2026-12-12": {
    "sports": 1,
    "movies": 1,
@@ -750,21 +749,29 @@
    "movies": 1,
    "music": 1,
    "viral": 1
+  },
+  "2026-12-18": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-17",
- "bengali_count": 0,
+ "bengali_date": "2026-12-18",
+ "bengali_count": 1,
  "recent_first_words": [
-  "who",
   "in",
-  "hbo"
+  "hbo",
+  "just"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-17",
- "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797576572
+ "follow_cta_date": "2026-12-18",
+ "follow_ctas_today": 0,
+ "recent_hooks": [
+  "so_processing"
+ ],
+ "recent_formats": [
+  "portrait",
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
