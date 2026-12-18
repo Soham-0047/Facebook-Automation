@@ -233,7 +233,8 @@
   "755f878eb842cedef2fdbbaed42b38e5",
   "a774612c0f9ff109d6732504f68ca9aa",
   "7fe2b04925272eef59e7d3c88e6c108a",
-  "3752956ce197f68a3201d5ce69706dc9"
+  "3752956ce197f68a3201d5ce69706dc9",
+  "2e35f6249e94047443ca59b0785fb9fb"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -469,37 +470,38 @@
   "who is pranav bhasin about director whose short we were here is eyeing oscar nomination",
   "kore eda hirokazu imanaka kohei and sunada mami go behind arashi s farewell tour in prime video documentary a truly precious opportunity exclusive",
   "how hbo s harry potter could break spell cast by netflix s nfl christmas",
-  "avengers doomsday box office collections marvel superhero ensemble has a historic rs 150 cr opening day in india"
+  "avengers doomsday box office collections marvel superhero ensemble has a historic rs 150 cr opening day in india",
+  "power producer mary parent on dune doomsday and what she learned from digger"
  ],
- "last_post_ts": 1797584966.658941,
+ "last_post_ts": 1797616045.9197266,
  "recent_categories": [
-  "gaming",
   "movies",
   "music",
   "viral",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "variety.com",
   "deadline.com",
-  "pinkvilla"
+  "pinkvilla",
+  "hollywoodreporter.com"
  ],
  "recent_shapes": [
-  "mini_story",
   "hot_take",
-  "receipts"
+  "receipts",
+  "stat_first"
  ],
  "recent_photo_ids": [
-  19012046,
-  17325393,
-  35280153,
   15442518,
   41672061,
   4273584,
   38345945,
   4329870,
   12810653,
-  38691340
+  38691340,
+  20115760,
+  35442235,
+  15802861
  ],
  "photo_vault": [
   {
@@ -720,10 +722,10 @@
   }
  ],
  "recent_personas": [
-  "kabir",
-  "dev"
+  "dev",
+  "arjun"
  ],
- "post_counter": 234,
+ "post_counter": 235,
  "category_days": {
   "2026-12-12": {
    "sports": 1,
@@ -751,22 +753,27 @@
    "viral": 1
   },
   "2026-12-18": {
-   "movies": 1
+   "movies": 1,
+   "gaming": 1
   }
  },
  "bengali_date": "2026-12-18",
  "bengali_count": 1,
  "recent_first_words": [
-  "in",
   "hbo",
-  "just"
+  "just",
+  "billion"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-18",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797602842
+ "recent_hooks": [
+  "so_anyway"
+ ],
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
