@@ -235,7 +235,8 @@
   "7fe2b04925272eef59e7d3c88e6c108a",
   "3752956ce197f68a3201d5ce69706dc9",
   "2e35f6249e94047443ca59b0785fb9fb",
-  "42fb21329f9abc478777025794476e61"
+  "42fb21329f9abc478777025794476e61",
+  "5530d6fcf65d99cafe48eafead678ff2"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -473,28 +474,28 @@
   "how hbo s harry potter could break spell cast by netflix s nfl christmas",
   "avengers doomsday box office collections marvel superhero ensemble has a historic rs 150 cr opening day in india",
   "power producer mary parent on dune doomsday and what she learned from digger",
-  "justin timberlake doc director notes star didn t have final cut but definitely wanted parts cut that was our deal"
+  "justin timberlake doc director notes star didn t have final cut but definitely wanted parts cut that was our deal",
+  "new halo movie and warcraft tv series announced by skydance"
  ],
- "last_post_ts": 1797670449.2055566,
+ "last_post_ts": 1797700440.3231502,
  "recent_categories": [
-  "music",
   "viral",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "pinkvilla",
   "hollywoodreporter.com",
-  "deadline.com"
+  "deadline.com",
+  "gamespot.com"
  ],
  "recent_shapes": [
-  "receipts",
   "stat_first",
-  "mini_story"
+  "mini_story",
+  "contrarian"
  ],
  "recent_photo_ids": [
-  41672061,
   4273584,
   38345945,
   4329870,
@@ -503,7 +504,8 @@
   20115760,
   35442235,
   15802861,
-  36448444
+  36448444,
+  9821830
  ],
  "photo_vault": [
   {
@@ -585,7 +587,7 @@
    "h": 1300,
    "photographer": "Anastasia  Shuraeva",
    "appeal": 0.661,
-   "ts": 1796968915
+   "ts": 1797700435
   },
   {
    "id": 18573163,
@@ -630,7 +632,7 @@
    "h": 1300,
    "photographer": "Imthiyaz Syed",
    "appeal": 0.654,
-   "ts": 1796968915
+   "ts": 1797700435
   },
   {
    "id": 34084882,
@@ -724,10 +726,10 @@
   }
  ],
  "recent_personas": [
-  "arjun",
-  "kabir"
+  "kabir",
+  "riya"
  ],
- "post_counter": 236,
+ "post_counter": 237,
  "category_days": {
   "2026-12-13": {
    "movies": 1,
@@ -754,22 +756,27 @@
    "gaming": 1
   },
   "2026-12-19": {
-   "movies": 1
+   "movies": 1,
+   "gaming": 1
   }
  },
  "bengali_date": "2026-12-19",
  "bengali_count": 0,
  "recent_first_words": [
-  "just",
   "billion",
-  "justin"
+  "justin",
+  "everyone"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-19",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797686701
+ "recent_hooks": [
+  "so_mytake"
+ ],
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
