@@ -234,7 +234,8 @@
   "a774612c0f9ff109d6732504f68ca9aa",
   "7fe2b04925272eef59e7d3c88e6c108a",
   "3752956ce197f68a3201d5ce69706dc9",
-  "2e35f6249e94047443ca59b0785fb9fb"
+  "2e35f6249e94047443ca59b0785fb9fb",
+  "42fb21329f9abc478777025794476e61"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -471,28 +472,28 @@
   "kore eda hirokazu imanaka kohei and sunada mami go behind arashi s farewell tour in prime video documentary a truly precious opportunity exclusive",
   "how hbo s harry potter could break spell cast by netflix s nfl christmas",
   "avengers doomsday box office collections marvel superhero ensemble has a historic rs 150 cr opening day in india",
-  "power producer mary parent on dune doomsday and what she learned from digger"
+  "power producer mary parent on dune doomsday and what she learned from digger",
+  "justin timberlake doc director notes star didn t have final cut but definitely wanted parts cut that was our deal"
  ],
- "last_post_ts": 1797616045.9197266,
+ "last_post_ts": 1797670449.2055566,
  "recent_categories": [
-  "movies",
   "music",
   "viral",
   "movies",
-  "gaming"
+  "gaming",
+  "movies"
  ],
  "recent_domains": [
-  "deadline.com",
   "pinkvilla",
-  "hollywoodreporter.com"
+  "hollywoodreporter.com",
+  "deadline.com"
  ],
  "recent_shapes": [
-  "hot_take",
   "receipts",
-  "stat_first"
+  "stat_first",
+  "mini_story"
  ],
  "recent_photo_ids": [
-  15442518,
   41672061,
   4273584,
   38345945,
@@ -501,7 +502,8 @@
   38691340,
   20115760,
   35442235,
-  15802861
+  15802861,
+  36448444
  ],
  "photo_vault": [
   {
@@ -722,16 +724,11 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "arjun"
+  "arjun",
+  "kabir"
  ],
- "post_counter": 235,
+ "post_counter": 236,
  "category_days": {
-  "2026-12-12": {
-   "sports": 1,
-   "movies": 1,
-   "music": 1
-  },
   "2026-12-13": {
    "movies": 1,
    "viral": 1
@@ -755,21 +752,25 @@
   "2026-12-18": {
    "movies": 1,
    "gaming": 1
+  },
+  "2026-12-19": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-18",
- "bengali_count": 1,
+ "bengali_date": "2026-12-19",
+ "bengali_count": 0,
  "recent_first_words": [
-  "hbo",
   "just",
-  "billion"
+  "billion",
+  "justin"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-18",
+ "follow_cta_date": "2026-12-19",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797661940
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
