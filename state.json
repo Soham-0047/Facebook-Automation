@@ -236,7 +236,8 @@
   "3752956ce197f68a3201d5ce69706dc9",
   "2e35f6249e94047443ca59b0785fb9fb",
   "42fb21329f9abc478777025794476e61",
-  "5530d6fcf65d99cafe48eafead678ff2"
+  "5530d6fcf65d99cafe48eafead678ff2",
+  "67cb5befe0622dfeba2a76b58b464f3a"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -475,28 +476,28 @@
   "avengers doomsday box office collections marvel superhero ensemble has a historic rs 150 cr opening day in india",
   "power producer mary parent on dune doomsday and what she learned from digger",
   "justin timberlake doc director notes star didn t have final cut but definitely wanted parts cut that was our deal",
-  "new halo movie and warcraft tv series announced by skydance"
+  "new halo movie and warcraft tv series announced by skydance",
+  "avengers doomsday smashes box office record with 75 million in previews dethroning spider man brand new day"
  ],
- "last_post_ts": 1797700440.3231502,
+ "last_post_ts": 1797757209.077376,
  "recent_categories": [
-  "viral",
   "movies",
   "gaming",
   "movies",
-  "gaming"
+  "gaming",
+  "movies"
  ],
  "recent_domains": [
-  "hollywoodreporter.com",
   "deadline.com",
-  "gamespot.com"
+  "gamespot.com",
+  "geektyrant.com"
  ],
  "recent_shapes": [
-  "stat_first",
   "mini_story",
-  "contrarian"
+  "contrarian",
+  "listicle"
  ],
  "recent_photo_ids": [
-  4273584,
   38345945,
   4329870,
   12810653,
@@ -505,7 +506,8 @@
   35442235,
   15802861,
   36448444,
-  9821830
+  9821830,
+  38691355
  ],
  "photo_vault": [
   {
@@ -726,15 +728,11 @@
   }
  ],
  "recent_personas": [
-  "kabir",
-  "riya"
+  "riya",
+  "kabir"
  ],
- "post_counter": 237,
+ "post_counter": 238,
  "category_days": {
-  "2026-12-13": {
-   "movies": 1,
-   "viral": 1
-  },
   "2026-12-14": {
    "movies": 1
   },
@@ -758,21 +756,28 @@
   "2026-12-19": {
    "movies": 1,
    "gaming": 1
+  },
+  "2026-12-20": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-19",
+ "bengali_date": "2026-12-20",
  "bengali_count": 0,
  "recent_first_words": [
-  "billion",
   "justin",
-  "everyone"
+  "everyone",
+  "avengers"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-19",
+ "follow_cta_date": "2026-12-20",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797748868
+ "recent_hooks": [
+  "scale"
+ ],
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
