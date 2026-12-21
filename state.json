@@ -238,7 +238,8 @@
   "42fb21329f9abc478777025794476e61",
   "5530d6fcf65d99cafe48eafead678ff2",
   "67cb5befe0622dfeba2a76b58b464f3a",
-  "4ebb5285ffdb932415880c114ef4b853"
+  "4ebb5285ffdb932415880c114ef4b853",
+  "fa1acad8a25393f2dd75b3511ed7681a"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -479,28 +480,28 @@
   "justin timberlake doc director notes star didn t have final cut but definitely wanted parts cut that was our deal",
   "new halo movie and warcraft tv series announced by skydance",
   "avengers doomsday smashes box office record with 75 million in previews dethroning spider man brand new day",
-  "the halo show and warcraft movie went nowhere so xbox announces a halo movie and warcraft show instead"
+  "the halo show and warcraft movie went nowhere so xbox announces a halo movie and warcraft show instead",
+  "china box office avengers doomsday storms to 119 million debut as dune part three faces release uncertainty"
  ],
- "last_post_ts": 1797787588.9456718,
+ "last_post_ts": 1797847517.2786667,
  "recent_categories": [
-  "gaming",
   "movies",
   "gaming",
   "movies",
-  "gaming"
+  "gaming",
+  "movies"
  ],
  "recent_domains": [
-  "gamespot.com",
   "geektyrant.com",
-  "pcgamer.com"
+  "pcgamer.com",
+  "variety.com"
  ],
  "recent_shapes": [
-  "contrarian",
   "listicle",
-  "cold_open"
+  "cold_open",
+  "guess_what"
  ],
  "recent_photo_ids": [
-  4329870,
   12810653,
   38691340,
   20115760,
@@ -509,7 +510,8 @@
   36448444,
   9821830,
   38691355,
-  12377483
+  12377483,
+  16453343
  ],
  "photo_vault": [
   {
@@ -730,14 +732,11 @@
   }
  ],
  "recent_personas": [
-  "kabir",
-  "dev"
+  "dev",
+  "kabir"
  ],
- "post_counter": 239,
+ "post_counter": 240,
  "category_days": {
-  "2026-12-14": {
-   "movies": 1
-  },
   "2026-12-15": {
    "gaming": 1,
    "movies": 1
@@ -762,21 +761,28 @@
   "2026-12-20": {
    "movies": 1,
    "gaming": 1
+  },
+  "2026-12-21": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-20",
+ "bengali_date": "2026-12-21",
  "bengali_count": 0,
  "recent_first_words": [
-  "everyone",
   "avengers",
-  "okay"
+  "okay",
+  "a"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-20",
+ "follow_cta_date": "2026-12-21",
  "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1797837940
+ "recent_hooks": [
+  "first_comment"
+ ],
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
