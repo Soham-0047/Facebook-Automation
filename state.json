@@ -242,7 +242,8 @@
   "fa1acad8a25393f2dd75b3511ed7681a",
   "61dc3fa5d95c63e797559cbe75315591",
   "373722a8e4973fa8a19680eb8ac20b29",
-  "21b8e8f262dbad76f92103f4840a6df4"
+  "21b8e8f262dbad76f92103f4840a6df4",
+  "ba60fc27e0c091b4243b041a734b26cc"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -487,28 +488,28 @@
   "china box office avengers doomsday storms to 119 million debut as dune part three faces release uncertainty",
   "brace yourself for two trippy new neuromancer teaser trailers video",
   "jay z super bowl halftime performance teased in new trailer narrated by daughter rumi carter",
-  "the legend of zelda unveils first trailer as nintendo brings iconic video game franchise to the big screen"
+  "the legend of zelda unveils first trailer as nintendo brings iconic video game franchise to the big screen",
+  "bollywood star govinda confirmed for alliance season 2 as prime video unveils first look exclusive"
  ],
- "last_post_ts": 1797967874.956453,
+ "last_post_ts": 1798018480.8578627,
  "recent_categories": [
-  "gaming",
   "movies",
   "gaming",
   "movies",
-  "gaming"
+  "gaming",
+  "movies"
  ],
  "recent_domains": [
-  "space.com",
   "variety.com",
-  "plataformamedia"
+  "plataformamedia",
+  "variety.com"
  ],
  "recent_shapes": [
-  "question_hook",
   "mini_story",
-  "react_split"
+  "react_split",
+  "hot_take"
  ],
  "recent_photo_ids": [
-  35442235,
   15802861,
   36448444,
   9821830,
@@ -517,7 +518,8 @@
   16453343,
   27062308,
   26447527,
-  12718976
+  12718976,
+  41695152
  ],
  "photo_vault": [
   {
@@ -573,6 +575,15 @@
    "photographer": "Adhen Wijaya Kusuma",
    "appeal": 0.673,
    "ts": 1797584963
+  },
+  {
+   "id": 41695152,
+   "url": "https://images.pexels.com/photos/41695152/pexels-photo-41695152.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 979,
+   "h": 1300,
+   "photographer": "Aman  Bakshi",
+   "appeal": 0.672,
+   "ts": 1798018475
   },
   {
    "id": 12719126,
@@ -726,22 +737,13 @@
    "photographer": "Nataliya Vaitkevich",
    "appeal": 0.627,
    "ts": 1796738209
-  },
-  {
-   "id": 28993079,
-   "url": "https://images.pexels.com/photos/28993079/pexels-photo-28993079.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-   "w": 867,
-   "h": 1300,
-   "photographer": "Matheus Bertelli",
-   "appeal": 0.625,
-   "ts": 1797374343
   }
  ],
  "recent_personas": [
-  "riya",
-  "arjun"
+  "arjun",
+  "dev"
  ],
- "post_counter": 243,
+ "post_counter": 244,
  "category_days": {
   "2026-12-17": {
    "movies": 1,
@@ -768,22 +770,24 @@
    "movies": 1
   },
   "2026-12-23": {
-   "gaming": 1
+   "gaming": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-23",
  "bengali_count": 0,
  "recent_first_words": [
-  "ever",
   "rumi",
-  "drop"
+  "drop",
+  "govinda"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-23",
- "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798010719
+ "follow_ctas_today": 1,
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
