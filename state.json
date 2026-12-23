@@ -243,7 +243,8 @@
   "61dc3fa5d95c63e797559cbe75315591",
   "373722a8e4973fa8a19680eb8ac20b29",
   "21b8e8f262dbad76f92103f4840a6df4",
-  "ba60fc27e0c091b4243b041a734b26cc"
+  "ba60fc27e0c091b4243b041a734b26cc",
+  "209abbbe1750fbbbfd003c75e7bcda90"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -489,28 +490,28 @@
   "brace yourself for two trippy new neuromancer teaser trailers video",
   "jay z super bowl halftime performance teased in new trailer narrated by daughter rumi carter",
   "the legend of zelda unveils first trailer as nintendo brings iconic video game franchise to the big screen",
-  "bollywood star govinda confirmed for alliance season 2 as prime video unveils first look exclusive"
+  "bollywood star govinda confirmed for alliance season 2 as prime video unveils first look exclusive",
+  "nintendo reveals first trailer for the legend of zelda movie confirms new cast members"
  ],
- "last_post_ts": 1798018480.8578627,
+ "last_post_ts": 1798053163.3967285,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "variety.com",
   "plataformamedia",
-  "variety.com"
+  "variety.com",
+  "gadgets360"
  ],
  "recent_shapes": [
-  "mini_story",
   "react_split",
-  "hot_take"
+  "hot_take",
+  "contrarian"
  ],
  "recent_photo_ids": [
-  15802861,
   36448444,
   9821830,
   38691355,
@@ -519,7 +520,8 @@
   27062308,
   26447527,
   12718976,
-  41695152
+  41695152,
+  12718989
  ],
  "photo_vault": [
   {
@@ -691,7 +693,7 @@
    "h": 1300,
    "photographer": "ROMAN ODINTSOV",
    "appeal": 0.648,
-   "ts": 1797967869
+   "ts": 1798053159
   },
   {
    "id": 19012046,
@@ -740,16 +742,11 @@
   }
  ],
  "recent_personas": [
-  "arjun",
-  "dev"
+  "dev",
+  "riya"
  ],
- "post_counter": 244,
+ "post_counter": 245,
  "category_days": {
-  "2026-12-17": {
-   "movies": 1,
-   "music": 1,
-   "viral": 1
-  },
   "2026-12-18": {
    "movies": 1,
    "gaming": 1
@@ -772,21 +769,28 @@
   "2026-12-23": {
    "gaming": 1,
    "movies": 1
+  },
+  "2026-12-24": {
+   "gaming": 1
   }
  },
- "bengali_date": "2026-12-23",
+ "bengali_date": "2026-12-24",
  "bengali_count": 0,
  "recent_first_words": [
-  "rumi",
   "drop",
-  "govinda"
+  "govinda",
+  "everyone"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-23",
- "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798038005
+ "follow_cta_date": "2026-12-24",
+ "follow_ctas_today": 0,
+ "recent_hooks": [
+  "hot_or_not"
+ ],
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
