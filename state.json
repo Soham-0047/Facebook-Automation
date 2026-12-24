@@ -244,7 +244,8 @@
   "373722a8e4973fa8a19680eb8ac20b29",
   "21b8e8f262dbad76f92103f4840a6df4",
   "ba60fc27e0c091b4243b041a734b26cc",
-  "209abbbe1750fbbbfd003c75e7bcda90"
+  "209abbbe1750fbbbfd003c75e7bcda90",
+  "0e492a952e4c3936c1c159d1a44ffd06"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -491,29 +492,28 @@
   "jay z super bowl halftime performance teased in new trailer narrated by daughter rumi carter",
   "the legend of zelda unveils first trailer as nintendo brings iconic video game franchise to the big screen",
   "bollywood star govinda confirmed for alliance season 2 as prime video unveils first look exclusive",
-  "nintendo reveals first trailer for the legend of zelda movie confirms new cast members"
+  "nintendo reveals first trailer for the legend of zelda movie confirms new cast members",
+  "emily in paris star ashley park says season 6 doesn t feel like the end there s always potential for more"
  ],
- "last_post_ts": 1798053163.3967285,
+ "last_post_ts": 1798105887.4303107,
  "recent_categories": [
-  "gaming",
   "movies",
   "gaming",
   "movies",
-  "gaming"
+  "gaming",
+  "movies"
  ],
  "recent_domains": [
-  "plataformamedia",
   "variety.com",
-  "gadgets360"
+  "gadgets360",
+  "variety.com"
  ],
  "recent_shapes": [
-  "react_split",
   "hot_take",
-  "contrarian"
+  "contrarian",
+  "guess_what"
  ],
  "recent_photo_ids": [
-  36448444,
-  9821830,
   38691355,
   12377483,
   16453343,
@@ -521,7 +521,9 @@
   26447527,
   12718976,
   41695152,
-  12718989
+  12718989,
+  4329870,
+  6789626
  ],
  "photo_vault": [
   {
@@ -684,7 +686,7 @@
    "h": 1300,
    "photographer": "Fabio Lange",
    "appeal": 0.65,
-   "ts": 1797530355
+   "ts": 1798105883
   },
   {
    "id": 12718989,
@@ -720,7 +722,7 @@
    "h": 1300,
    "photographer": "cottonbro studio",
    "appeal": 0.637,
-   "ts": 1797530355
+   "ts": 1798105889
   },
   {
    "id": 9972647,
@@ -742,10 +744,10 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "riya"
+  "riya",
+  "kabir"
  ],
- "post_counter": 245,
+ "post_counter": 246,
  "category_days": {
   "2026-12-18": {
    "movies": 1,
@@ -771,22 +773,28 @@
    "movies": 1
   },
   "2026-12-24": {
-   "gaming": 1
+   "gaming": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-24",
- "bengali_count": 0,
+ "bengali_count": 1,
  "recent_first_words": [
-  "drop",
   "govinda",
-  "everyone"
+  "everyone",
+  "a"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-24",
- "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798097547
+ "follow_ctas_today": 1,
+ "recent_hooks": [
+  "vote_emoji"
+ ],
+ "recent_formats": [
+  "square",
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
