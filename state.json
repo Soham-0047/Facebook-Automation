@@ -245,7 +245,8 @@
   "21b8e8f262dbad76f92103f4840a6df4",
   "ba60fc27e0c091b4243b041a734b26cc",
   "209abbbe1750fbbbfd003c75e7bcda90",
-  "0e492a952e4c3936c1c159d1a44ffd06"
+  "0e492a952e4c3936c1c159d1a44ffd06",
+  "11d72e0834d8c3765fceeec16ebe0244"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -493,28 +494,28 @@
   "the legend of zelda unveils first trailer as nintendo brings iconic video game franchise to the big screen",
   "bollywood star govinda confirmed for alliance season 2 as prime video unveils first look exclusive",
   "nintendo reveals first trailer for the legend of zelda movie confirms new cast members",
-  "emily in paris star ashley park says season 6 doesn t feel like the end there s always potential for more"
+  "emily in paris star ashley park says season 6 doesn t feel like the end there s always potential for more",
+  "the gilded age courts another series viewership high for season 4 finale"
  ],
- "last_post_ts": 1798105887.4303107,
+ "last_post_ts": 1798138980.9300725,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "gaming",
-  "movies"
+  "movies",
+  "tv"
  ],
  "recent_domains": [
-  "variety.com",
   "gadgets360",
-  "variety.com"
+  "variety.com",
+  "deadline.com"
  ],
  "recent_shapes": [
-  "hot_take",
   "contrarian",
-  "guess_what"
+  "guess_what",
+  "mini_story"
  ],
  "recent_photo_ids": [
-  38691355,
   12377483,
   16453343,
   27062308,
@@ -523,7 +524,8 @@
   41695152,
   12718989,
   4329870,
-  6789626
+  6789626,
+  10520141
  ],
  "photo_vault": [
   {
@@ -707,6 +709,24 @@
    "ts": 1797374343
   },
   {
+   "id": 10520141,
+   "url": "https://images.pexels.com/photos/10520141/pexels-photo-10520141.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Sami  Abdullah",
+   "appeal": 0.645,
+   "ts": 1798138976
+  },
+  {
+   "id": 8767216,
+   "url": "https://images.pexels.com/photos/8767216/pexels-photo-8767216.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "cottonbro studio",
+   "appeal": 0.64,
+   "ts": 1798138976
+  },
+  {
    "id": 18660132,
    "url": "https://images.pexels.com/photos/18660132/pexels-photo-18660132.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
    "w": 867,
@@ -723,36 +743,14 @@
    "photographer": "cottonbro studio",
    "appeal": 0.637,
    "ts": 1798105889
-  },
-  {
-   "id": 9972647,
-   "url": "https://images.pexels.com/photos/9972647/pexels-photo-9972647.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-   "w": 867,
-   "h": 1300,
-   "photographer": "Faruk Tokluoğlu",
-   "appeal": 0.629,
-   "ts": 1796398825
-  },
-  {
-   "id": 6532602,
-   "url": "https://images.pexels.com/photos/6532602/pexels-photo-6532602.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-   "w": 867,
-   "h": 1300,
-   "photographer": "Nataliya Vaitkevich",
-   "appeal": 0.627,
-   "ts": 1796738209
   }
  ],
  "recent_personas": [
-  "riya",
-  "kabir"
+  "kabir",
+  "ananya"
  ],
- "post_counter": 246,
+ "post_counter": 247,
  "category_days": {
-  "2026-12-18": {
-   "movies": 1,
-   "gaming": 1
-  },
   "2026-12-19": {
    "movies": 1,
    "gaming": 1
@@ -775,21 +773,28 @@
   "2026-12-24": {
    "gaming": 1,
    "movies": 1
+  },
+  "2026-12-25": {
+   "tv": 1
   }
  },
- "bengali_date": "2026-12-24",
- "bengali_count": 1,
+ "bengali_date": "2026-12-25",
+ "bengali_count": 0,
  "recent_first_words": [
-  "govinda",
   "everyone",
-  "a"
+  "a",
+  "i"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-24",
+ "follow_cta_date": "2026-12-25",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798124265
+ "recent_hooks": [
+  "so_wow"
+ ],
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
