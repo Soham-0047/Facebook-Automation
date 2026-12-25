@@ -246,7 +246,8 @@
   "ba60fc27e0c091b4243b041a734b26cc",
   "209abbbe1750fbbbfd003c75e7bcda90",
   "0e492a952e4c3936c1c159d1a44ffd06",
-  "11d72e0834d8c3765fceeec16ebe0244"
+  "11d72e0834d8c3765fceeec16ebe0244",
+  "ac2e041a891d90291731524e406f8904"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -495,28 +496,28 @@
   "bollywood star govinda confirmed for alliance season 2 as prime video unveils first look exclusive",
   "nintendo reveals first trailer for the legend of zelda movie confirms new cast members",
   "emily in paris star ashley park says season 6 doesn t feel like the end there s always potential for more",
-  "the gilded age courts another series viewership high for season 4 finale"
+  "the gilded age courts another series viewership high for season 4 finale",
+  "king worldwide box office collection day 1 shah rukh khan film beats dhurandhar and jailer with 99 crore start but can t match pathaan bollywood"
  ],
- "last_post_ts": 1798138980.9300725,
+ "last_post_ts": 1798192434.5463002,
  "recent_categories": [
-  "gaming",
   "movies",
   "gaming",
   "movies",
-  "tv"
+  "tv",
+  "movies"
  ],
  "recent_domains": [
-  "gadgets360",
   "variety.com",
-  "deadline.com"
+  "deadline.com",
+  "hindustantimes"
  ],
  "recent_shapes": [
-  "contrarian",
   "guess_what",
-  "mini_story"
+  "mini_story",
+  "react_split"
  ],
  "recent_photo_ids": [
-  12377483,
   16453343,
   27062308,
   26447527,
@@ -525,7 +526,8 @@
   12718989,
   4329870,
   6789626,
-  10520141
+  10520141,
+  41695153
  ],
  "photo_vault": [
   {
@@ -617,15 +619,6 @@
    "photographer": "Anastasia  Shuraeva",
    "appeal": 0.661,
    "ts": 1797700435
-  },
-  {
-   "id": 18573163,
-   "url": "https://images.pexels.com/photos/18573163/pexels-photo-18573163.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-   "w": 867,
-   "h": 1300,
-   "photographer": "Valeria Boltneva",
-   "appeal": 0.657,
-   "ts": 1796374696
   },
   {
    "id": 40065820,
@@ -746,10 +739,10 @@
   }
  ],
  "recent_personas": [
-  "kabir",
-  "ananya"
+  "ananya",
+  "arjun"
  ],
- "post_counter": 247,
+ "post_counter": 248,
  "category_days": {
   "2026-12-19": {
    "movies": 1,
@@ -775,22 +768,24 @@
    "movies": 1
   },
   "2026-12-25": {
-   "tv": 1
+   "tv": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-25",
  "bengali_count": 0,
  "recent_first_words": [
-  "everyone",
   "a",
-  "i"
+  "i",
+  "drop"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-25",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798184779
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
