@@ -247,7 +247,8 @@
   "209abbbe1750fbbbfd003c75e7bcda90",
   "0e492a952e4c3936c1c159d1a44ffd06",
   "11d72e0834d8c3765fceeec16ebe0244",
-  "ac2e041a891d90291731524e406f8904"
+  "ac2e041a891d90291731524e406f8904",
+  "50c04be6647d30010048b0efc2b5eb3b"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -497,28 +498,28 @@
   "nintendo reveals first trailer for the legend of zelda movie confirms new cast members",
   "emily in paris star ashley park says season 6 doesn t feel like the end there s always potential for more",
   "the gilded age courts another series viewership high for season 4 finale",
-  "king worldwide box office collection day 1 shah rukh khan film beats dhurandhar and jailer with 99 crore start but can t match pathaan bollywood"
+  "king worldwide box office collection day 1 shah rukh khan film beats dhurandhar and jailer with 99 crore start but can t match pathaan bollywood",
+  "5 years of the james webb space telescope see 5 cosmic gifts nasa s flagship space telescope has given astronomers"
  ],
- "last_post_ts": 1798192434.5463002,
+ "last_post_ts": 1798224901.206981,
  "recent_categories": [
-  "movies",
   "gaming",
   "movies",
   "tv",
-  "movies"
+  "movies",
+  "space"
  ],
  "recent_domains": [
-  "variety.com",
   "deadline.com",
-  "hindustantimes"
+  "hindustantimes",
+  "space.com"
  ],
  "recent_shapes": [
-  "guess_what",
   "mini_story",
-  "react_split"
+  "react_split",
+  "cold_open"
  ],
  "recent_photo_ids": [
-  16453343,
   27062308,
   26447527,
   12718976,
@@ -527,7 +528,8 @@
   4329870,
   6789626,
   10520141,
-  41695153
+  41695153,
+  3697811
  ],
  "photo_vault": [
   {
@@ -601,15 +603,6 @@
    "photographer": "ROMAN ODINTSOV",
    "appeal": 0.666,
    "ts": 1797273148
-  },
-  {
-   "id": 16118362,
-   "url": "https://images.pexels.com/photos/16118362/pexels-photo-16118362.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-   "w": 867,
-   "h": 1300,
-   "photographer": "Valentin Angel Fernandez",
-   "appeal": 0.666,
-   "ts": 1796398825
   },
   {
    "id": 9821830,
@@ -739,15 +732,11 @@
   }
  ],
  "recent_personas": [
-  "ananya",
-  "arjun"
+  "arjun",
+  "ananya"
  ],
- "post_counter": 248,
+ "post_counter": 249,
  "category_days": {
-  "2026-12-19": {
-   "movies": 1,
-   "gaming": 1
-  },
   "2026-12-20": {
    "movies": 1,
    "gaming": 1
@@ -770,21 +759,28 @@
   "2026-12-25": {
    "tv": 1,
    "movies": 1
+  },
+  "2026-12-26": {
+   "space": 1
   }
  },
- "bengali_date": "2026-12-25",
+ "bengali_date": "2026-12-26",
  "bengali_count": 0,
  "recent_first_words": [
-  "a",
   "i",
-  "drop"
+  "drop",
+  "okay"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-25",
+ "follow_cta_date": "2026-12-26",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798210635
+ "recent_hooks": [
+  "share_score"
+ ],
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
