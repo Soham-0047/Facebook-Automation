@@ -248,7 +248,8 @@
   "0e492a952e4c3936c1c159d1a44ffd06",
   "11d72e0834d8c3765fceeec16ebe0244",
   "ac2e041a891d90291731524e406f8904",
-  "50c04be6647d30010048b0efc2b5eb3b"
+  "50c04be6647d30010048b0efc2b5eb3b",
+  "05575df15f7e19d860b981b75ffa5674"
  ],
  "posted_titles": [
   "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
@@ -499,28 +500,28 @@
   "emily in paris star ashley park says season 6 doesn t feel like the end there s always potential for more",
   "the gilded age courts another series viewership high for season 4 finale",
   "king worldwide box office collection day 1 shah rukh khan film beats dhurandhar and jailer with 99 crore start but can t match pathaan bollywood",
-  "5 years of the james webb space telescope see 5 cosmic gifts nasa s flagship space telescope has given astronomers"
+  "5 years of the james webb space telescope see 5 cosmic gifts nasa s flagship space telescope has given astronomers",
+  "avengers doomsday box office collection day 9 marvel film sees 51 jump nears rs 450 crore in india"
  ],
- "last_post_ts": 1798224901.206981,
+ "last_post_ts": 1798277182.1608899,
  "recent_categories": [
-  "gaming",
   "movies",
   "tv",
   "movies",
-  "space"
+  "space",
+  "movies"
  ],
  "recent_domains": [
-  "deadline.com",
   "hindustantimes",
-  "space.com"
+  "space.com",
+  "ndtvprofit"
  ],
  "recent_shapes": [
-  "mini_story",
   "react_split",
-  "cold_open"
+  "cold_open",
+  "stat_first"
  ],
  "recent_photo_ids": [
-  27062308,
   26447527,
   12718976,
   41695152,
@@ -529,7 +530,8 @@
   6789626,
   10520141,
   41695153,
-  3697811
+  3697811,
+  12810653
  ],
  "photo_vault": [
   {
@@ -584,7 +586,7 @@
    "h": 1300,
    "photographer": "Adhen Wijaya Kusuma",
    "appeal": 0.673,
-   "ts": 1797584963
+   "ts": 1798277176
   },
   {
    "id": 41695152,
@@ -732,10 +734,10 @@
   }
  ],
  "recent_personas": [
-  "arjun",
-  "ananya"
+  "ananya",
+  "riya"
  ],
- "post_counter": 249,
+ "post_counter": 250,
  "category_days": {
   "2026-12-20": {
    "movies": 1,
@@ -761,22 +763,24 @@
    "movies": 1
   },
   "2026-12-26": {
-   "space": 1
+   "space": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-26",
  "bengali_count": 0,
  "recent_first_words": [
-  "i",
   "drop",
-  "okay"
+  "okay",
+  "rs"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-26",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798270051
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
