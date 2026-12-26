@@ -249,10 +249,10 @@
   "11d72e0834d8c3765fceeec16ebe0244",
   "ac2e041a891d90291731524e406f8904",
   "50c04be6647d30010048b0efc2b5eb3b",
-  "05575df15f7e19d860b981b75ffa5674"
+  "05575df15f7e19d860b981b75ffa5674",
+  "9811c7ca3f60deaf0e76eec3c2d6065a"
  ],
  "posted_titles": [
-  "sarvam becomes india s newest ai unicorn with 234 million funding round led by hcltech",
   "jio platforms gets sebi nod for 3 8 billion ipo could be india s biggest listing",
   "watch sarvam ai s unicorn leap india s biggest sovereign ai moment sarvam ai has joined the unicorn club after raising 234 million in fresh funding marking one of the largest investments in an indian ai startup the round was led by hcltech why",
   "phonepe files confidential 1 3b ipo with sebi eyes 15b valuation major market impact",
@@ -501,25 +501,26 @@
   "the gilded age courts another series viewership high for season 4 finale",
   "king worldwide box office collection day 1 shah rukh khan film beats dhurandhar and jailer with 99 crore start but can t match pathaan bollywood",
   "5 years of the james webb space telescope see 5 cosmic gifts nasa s flagship space telescope has given astronomers",
-  "avengers doomsday box office collection day 9 marvel film sees 51 jump nears rs 450 crore in india"
+  "avengers doomsday box office collection day 9 marvel film sees 51 jump nears rs 450 crore in india",
+  "glasscamera free iphone app that mimics classic film cameras goes viral over christmas"
  ],
- "last_post_ts": 1798277182.1608899,
+ "last_post_ts": 1798307217.0665963,
  "recent_categories": [
-  "movies",
   "tv",
   "movies",
   "space",
-  "movies"
+  "movies",
+  "viral"
  ],
  "recent_domains": [
-  "hindustantimes",
   "space.com",
-  "ndtvprofit"
+  "ndtvprofit",
+  "arageek"
  ],
  "recent_shapes": [
-  "react_split",
   "cold_open",
-  "stat_first"
+  "stat_first",
+  "question_hook"
  ],
  "recent_photo_ids": [
   26447527,
@@ -734,10 +735,10 @@
   }
  ],
  "recent_personas": [
-  "ananya",
-  "riya"
+  "riya",
+  "meera"
  ],
- "post_counter": 250,
+ "post_counter": 251,
  "category_days": {
   "2026-12-20": {
    "movies": 1,
@@ -764,22 +765,21 @@
   },
   "2026-12-26": {
    "space": 1,
-   "movies": 1
+   "movies": 1,
+   "viral": 1
   }
  },
  "bengali_date": "2026-12-26",
  "bengali_count": 0,
  "recent_first_words": [
-  "drop",
   "okay",
-  "rs"
+  "rs",
+  "ever"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-26",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798294779
+ "last_post_was_special": false
 }
