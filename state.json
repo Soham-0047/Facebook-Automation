@@ -781,8 +781,7 @@
  "followups_today": 0,
  "follow_cta_date": "2026-12-27",
  "follow_ctas_today": 0,
- "recent_hooks": [
-  "so_wow"
- ],
- "last_post_was_special": false
+ "replied_comment_ids": [],
+ "liked_comment_ids": [],
+ "engage_last_ts": 1798382536
 }
