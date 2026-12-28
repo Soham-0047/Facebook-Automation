@@ -253,10 +253,10 @@
   "9811c7ca3f60deaf0e76eec3c2d6065a",
   "66747c6138b2e72fe7a94d5f13c6d7d0",
   "d4b86c579206f205fef1e638ab786bab",
-  "03bb3e871dd9d452032c11954ef5a773"
+  "03bb3e871dd9d452032c11954ef5a773",
+  "ef6f248cef28f5f4f81e7c2dc7d0fe47"
  ],
  "posted_titles": [
-  "indian ai startup emergent becomes unicorn after raising 130 million at 1 5 billion valuation",
   "jio ipo soon ril s telecom arm gets sebi nod for rs 37 700 crore offering",
   "mctech3 hcltech to lead sarvam ai 300 million round startup ipo lock ins hit unlock season after layoffs oracle revokes campus offers",
   "ai cybersecurity startup deep algorithm raises rs 16 crore funding from unicorn india ventures",
@@ -505,29 +505,28 @@
   "glasscamera free iphone app that mimics classic film cameras goes viral over christmas",
   "2026 27 awards season calendar oscars emmys grammys tonys guilds more",
   "the wildest celebrity moments of 2026 a super bowl wedding and a 15 000 bird row",
-  "king box office collectiond ay 5 live"
+  "king box office collectiond ay 5 live",
+  "blackpink s jisoo announces debut solo album blur"
  ],
- "last_post_ts": 1798455110.6425147,
+ "last_post_ts": 1798498187.7950687,
  "recent_categories": [
-  "movies",
   "viral",
   "movies",
   "sports",
-  "movies"
+  "movies",
+  "music"
  ],
  "recent_domains": [
-  "deadline.com",
   "thepinknews.com",
-  "timesofindia.indiatimes.com"
+  "timesofindia.indiatimes.com",
+  "nme.com"
  ],
  "recent_shapes": [
-  "hot_take",
   "listicle",
-  "mini_story"
+  "mini_story",
+  "cold_open"
  ],
  "recent_photo_ids": [
-  41695152,
-  12718989,
   4329870,
   6789626,
   10520141,
@@ -535,7 +534,9 @@
   3697811,
   12810653,
   35120829,
-  8652199
+  8652199,
+  18191481,
+  20184396
  ],
  "photo_vault": [
   {
@@ -756,15 +757,11 @@
   }
  ],
  "recent_personas": [
-  "kabir",
-  "ananya"
+  "ananya",
+  "riya"
  ],
- "post_counter": 254,
+ "post_counter": 255,
  "category_days": {
-  "2026-12-22": {
-   "gaming": 1,
-   "movies": 1
-  },
   "2026-12-23": {
    "gaming": 1,
    "movies": 1
@@ -788,21 +785,29 @@
   },
   "2026-12-28": {
    "movies": 1
+  },
+  "2026-12-29": {
+   "music": 1
   }
  },
- "bengali_date": "2026-12-28",
- "bengali_count": 0,
+ "bengali_date": "2026-12-29",
+ "bengali_count": 1,
  "recent_first_words": [
-  "oscars",
   "celebrity",
-  "suhana"
+  "suhana",
+  "okay"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-28",
- "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798480700
+ "follow_cta_date": "2026-12-29",
+ "follow_ctas_today": 0,
+ "recent_hooks": [
+  "scale"
+ ],
+ "recent_formats": [
+  "square",
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
