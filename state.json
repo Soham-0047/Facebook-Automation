@@ -252,10 +252,10 @@
   "05575df15f7e19d860b981b75ffa5674",
   "9811c7ca3f60deaf0e76eec3c2d6065a",
   "66747c6138b2e72fe7a94d5f13c6d7d0",
-  "d4b86c579206f205fef1e638ab786bab"
+  "d4b86c579206f205fef1e638ab786bab",
+  "03bb3e871dd9d452032c11954ef5a773"
  ],
  "posted_titles": [
-  "phonepe files confidential 1 3b ipo with sebi eyes 15b valuation major market impact",
   "indian ai startup emergent becomes unicorn after raising 130 million at 1 5 billion valuation",
   "jio ipo soon ril s telecom arm gets sebi nod for rs 37 700 crore offering",
   "mctech3 hcltech to lead sarvam ai 300 million round startup ipo lock ins hit unlock season after layoffs oracle revokes campus offers",
@@ -504,28 +504,28 @@
   "avengers doomsday box office collection day 9 marvel film sees 51 jump nears rs 450 crore in india",
   "glasscamera free iphone app that mimics classic film cameras goes viral over christmas",
   "2026 27 awards season calendar oscars emmys grammys tonys guilds more",
-  "the wildest celebrity moments of 2026 a super bowl wedding and a 15 000 bird row"
+  "the wildest celebrity moments of 2026 a super bowl wedding and a 15 000 bird row",
+  "king box office collectiond ay 5 live"
  ],
- "last_post_ts": 1798395037.6270742,
+ "last_post_ts": 1798455110.6425147,
  "recent_categories": [
-  "space",
   "movies",
   "viral",
   "movies",
-  "sports"
+  "sports",
+  "movies"
  ],
  "recent_domains": [
-  "arageek",
   "deadline.com",
-  "thepinknews.com"
+  "thepinknews.com",
+  "timesofindia.indiatimes.com"
  ],
  "recent_shapes": [
-  "question_hook",
   "hot_take",
-  "listicle"
+  "listicle",
+  "mini_story"
  ],
  "recent_photo_ids": [
-  12718976,
   41695152,
   12718989,
   4329870,
@@ -534,7 +534,8 @@
   41695153,
   3697811,
   12810653,
-  35120829
+  35120829,
+  8652199
  ],
  "photo_vault": [
   {
@@ -580,7 +581,7 @@
    "h": 1300,
    "photographer": "hello aesthe",
    "appeal": 0.682,
-   "ts": 1797220452
+   "ts": 1798455104
   },
   {
    "id": 41672061,
@@ -652,7 +653,7 @@
    "h": 1300,
    "photographer": "hello aesthe",
    "appeal": 0.655,
-   "ts": 1797220452
+   "ts": 1798455104
   },
   {
    "id": 12377483,
@@ -670,7 +671,7 @@
    "h": 1300,
    "photographer": "Sami TÜRK",
    "appeal": 0.653,
-   "ts": 1796924639
+   "ts": 1798455104
   },
   {
    "id": 12718976,
@@ -755,14 +756,11 @@
   }
  ],
  "recent_personas": [
-  "dev",
-  "kabir"
+  "kabir",
+  "ananya"
  ],
- "post_counter": 253,
+ "post_counter": 254,
  "category_days": {
-  "2026-12-21": {
-   "movies": 1
-  },
   "2026-12-22": {
    "gaming": 1,
    "movies": 1
@@ -787,21 +785,28 @@
   "2026-12-27": {
    "movies": 1,
    "sports": 1
+  },
+  "2026-12-28": {
+   "movies": 1
   }
  },
- "bengali_date": "2026-12-27",
+ "bengali_date": "2026-12-28",
  "bengali_count": 0,
  "recent_first_words": [
-  "ever",
   "oscars",
-  "celebrity"
+  "celebrity",
+  "suhana"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-27",
- "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798446158
+ "follow_cta_date": "2026-12-28",
+ "follow_ctas_today": 1,
+ "recent_hooks": [
+  "so_mytake"
+ ],
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
