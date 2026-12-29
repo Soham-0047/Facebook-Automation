@@ -254,10 +254,10 @@
   "66747c6138b2e72fe7a94d5f13c6d7d0",
   "d4b86c579206f205fef1e638ab786bab",
   "03bb3e871dd9d452032c11954ef5a773",
-  "ef6f248cef28f5f4f81e7c2dc7d0fe47"
+  "ef6f248cef28f5f4f81e7c2dc7d0fe47",
+  "dc23400fc9760db7b8f286da5c13e1fe"
  ],
  "posted_titles": [
-  "jio ipo soon ril s telecom arm gets sebi nod for rs 37 700 crore offering",
   "mctech3 hcltech to lead sarvam ai 300 million round startup ipo lock ins hit unlock season after layoffs oracle revokes campus offers",
   "ai cybersecurity startup deep algorithm raises rs 16 crore funding from unicorn india ventures",
   "chinese ai chipmaker enflame aims to raise 908 million after setting shanghai ipo price",
@@ -506,28 +506,28 @@
   "2026 27 awards season calendar oscars emmys grammys tonys guilds more",
   "the wildest celebrity moments of 2026 a super bowl wedding and a 15 000 bird row",
   "king box office collectiond ay 5 live",
-  "blackpink s jisoo announces debut solo album blur"
+  "blackpink s jisoo announces debut solo album blur",
+  "xo kitty star anna cathcart reacts to netflix series cancellation a corner of my heart will always have an xo engraved on it"
  ],
- "last_post_ts": 1798498187.7950687,
+ "last_post_ts": 1798539991.2781565,
  "recent_categories": [
-  "viral",
   "movies",
   "sports",
   "movies",
-  "music"
+  "music",
+  "movies"
  ],
  "recent_domains": [
-  "thepinknews.com",
   "timesofindia.indiatimes.com",
-  "nme.com"
+  "nme.com",
+  "variety.com"
  ],
  "recent_shapes": [
-  "listicle",
   "mini_story",
-  "cold_open"
+  "cold_open",
+  "guess_what"
  ],
  "recent_photo_ids": [
-  4329870,
   6789626,
   10520141,
   41695153,
@@ -536,7 +536,8 @@
   35120829,
   8652199,
   18191481,
-  20184396
+  20184396,
+  3709371
  ],
  "photo_vault": [
   {
@@ -757,10 +758,10 @@
   }
  ],
  "recent_personas": [
-  "ananya",
-  "riya"
+  "riya",
+  "meera"
  ],
- "post_counter": 255,
+ "post_counter": 256,
  "category_days": {
   "2026-12-23": {
    "gaming": 1,
@@ -787,22 +788,24 @@
    "movies": 1
   },
   "2026-12-29": {
-   "music": 1
+   "music": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-29",
  "bengali_count": 1,
  "recent_first_words": [
-  "celebrity",
   "suhana",
-  "okay"
+  "okay",
+  "a"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-29",
- "follow_ctas_today": 0,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798532963
+ "follow_ctas_today": 1,
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
