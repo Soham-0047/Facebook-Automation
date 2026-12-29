@@ -255,10 +255,10 @@
   "d4b86c579206f205fef1e638ab786bab",
   "03bb3e871dd9d452032c11954ef5a773",
   "ef6f248cef28f5f4f81e7c2dc7d0fe47",
-  "dc23400fc9760db7b8f286da5c13e1fe"
+  "dc23400fc9760db7b8f286da5c13e1fe",
+  "96327516037525b8448e523062560af5"
  ],
  "posted_titles": [
-  "mctech3 hcltech to lead sarvam ai 300 million round startup ipo lock ins hit unlock season after layoffs oracle revokes campus offers",
   "ai cybersecurity startup deep algorithm raises rs 16 crore funding from unicorn india ventures",
   "chinese ai chipmaker enflame aims to raise 908 million after setting shanghai ipo price",
   "indian startups raised over 1 08 billion from june 22 to june 27 2026 fintech unicorn cred tops the list",
@@ -507,28 +507,28 @@
   "the wildest celebrity moments of 2026 a super bowl wedding and a 15 000 bird row",
   "king box office collectiond ay 5 live",
   "blackpink s jisoo announces debut solo album blur",
-  "xo kitty star anna cathcart reacts to netflix series cancellation a corner of my heart will always have an xo engraved on it"
+  "xo kitty star anna cathcart reacts to netflix series cancellation a corner of my heart will always have an xo engraved on it",
+  "ye hit with 439 000 final judgment after hurricane copyright infringement trial"
  ],
- "last_post_ts": 1798539991.2781565,
+ "last_post_ts": 1798575371.6312704,
  "recent_categories": [
-  "movies",
   "sports",
   "movies",
   "music",
-  "movies"
+  "movies",
+  "music"
  ],
  "recent_domains": [
-  "timesofindia.indiatimes.com",
   "nme.com",
-  "variety.com"
+  "variety.com",
+  "billboard.com"
  ],
  "recent_shapes": [
-  "mini_story",
   "cold_open",
-  "guess_what"
+  "guess_what",
+  "question_hook"
  ],
  "recent_photo_ids": [
-  6789626,
   10520141,
   41695153,
   3697811,
@@ -537,7 +537,8 @@
   8652199,
   18191481,
   20184396,
-  3709371
+  3709371,
+  41823784
  ],
  "photo_vault": [
   {
@@ -721,6 +722,15 @@
    "ts": 1798138976
   },
   {
+   "id": 41823784,
+   "url": "https://images.pexels.com/photos/41823784/pexels-photo-41823784.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Cuong Duyen Ceramics",
+   "appeal": 0.645,
+   "ts": 1798575367
+  },
+  {
    "id": 8767216,
    "url": "https://images.pexels.com/photos/8767216/pexels-photo-8767216.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
    "w": 867,
@@ -746,27 +756,14 @@
    "photographer": "cottonbro studio",
    "appeal": 0.637,
    "ts": 1798105889
-  },
-  {
-   "id": 34319805,
-   "url": "https://images.pexels.com/photos/34319805/pexels-photo-34319805.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-   "w": 975,
-   "h": 1300,
-   "photographer": "Efrem  Efre",
-   "appeal": 0.635,
-   "ts": 1798395032
   }
  ],
  "recent_personas": [
-  "riya",
-  "meera"
+  "meera",
+  "kabir"
  ],
- "post_counter": 256,
+ "post_counter": 257,
  "category_days": {
-  "2026-12-23": {
-   "gaming": 1,
-   "movies": 1
-  },
   "2026-12-24": {
    "gaming": 1,
    "movies": 1
@@ -790,21 +787,25 @@
   "2026-12-29": {
    "music": 1,
    "movies": 1
+  },
+  "2026-12-30": {
+   "music": 1
   }
  },
- "bengali_date": "2026-12-29",
- "bengali_count": 1,
+ "bengali_date": "2026-12-30",
+ "bengali_count": 0,
  "recent_first_words": [
-  "suhana",
   "okay",
-  "a"
+  "a",
+  "did"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-29",
+ "follow_cta_date": "2026-12-30",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798559582
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
