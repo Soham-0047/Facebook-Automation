@@ -256,10 +256,10 @@
   "03bb3e871dd9d452032c11954ef5a773",
   "ef6f248cef28f5f4f81e7c2dc7d0fe47",
   "dc23400fc9760db7b8f286da5c13e1fe",
-  "96327516037525b8448e523062560af5"
+  "96327516037525b8448e523062560af5",
+  "5e54bce3f7e18c3bcf8324f35aa77e01"
  ],
  "posted_titles": [
-  "ai cybersecurity startup deep algorithm raises rs 16 crore funding from unicorn india ventures",
   "chinese ai chipmaker enflame aims to raise 908 million after setting shanghai ipo price",
   "indian startups raised over 1 08 billion from june 22 to june 27 2026 fintech unicorn cred tops the list",
   "from 3 5 bn to 200 mn upgrad completes unacademy acquisition",
@@ -508,28 +508,28 @@
   "king box office collectiond ay 5 live",
   "blackpink s jisoo announces debut solo album blur",
   "xo kitty star anna cathcart reacts to netflix series cancellation a corner of my heart will always have an xo engraved on it",
-  "ye hit with 439 000 final judgment after hurricane copyright infringement trial"
+  "ye hit with 439 000 final judgment after hurricane copyright infringement trial",
+  "avengers doomsday box office day 13 marvel blockbuster holds steady on tuesday with rs 6 04 crores collections approach rs 485 crores in india"
  ],
- "last_post_ts": 1798575371.6312704,
+ "last_post_ts": 1798625920.417283,
  "recent_categories": [
-  "sports",
   "movies",
   "music",
   "movies",
-  "music"
+  "music",
+  "movies"
  ],
  "recent_domains": [
-  "nme.com",
   "variety.com",
-  "billboard.com"
+  "billboard.com",
+  "bollywoodhungama"
  ],
  "recent_shapes": [
-  "cold_open",
   "guess_what",
-  "question_hook"
+  "question_hook",
+  "react_split"
  ],
  "recent_photo_ids": [
-  10520141,
   41695153,
   3697811,
   12810653,
@@ -538,7 +538,8 @@
   18191481,
   20184396,
   3709371,
-  41823784
+  41823784,
+  38691340
  ],
  "photo_vault": [
   {
@@ -549,15 +550,6 @@
    "photographer": "Stephen Leonardi",
    "appeal": 0.729,
    "ts": 1798395032
-  },
-  {
-   "id": 41299182,
-   "url": "https://images.pexels.com/photos/41299182/pexels-photo-41299182.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-   "w": 863,
-   "h": 1300,
-   "photographer": "Hugo Guillemard",
-   "appeal": 0.711,
-   "ts": 1796773246
   },
   {
    "id": 7005685,
@@ -759,10 +751,10 @@
   }
  ],
  "recent_personas": [
-  "meera",
-  "kabir"
+  "kabir",
+  "meera"
  ],
- "post_counter": 257,
+ "post_counter": 258,
  "category_days": {
   "2026-12-24": {
    "gaming": 1,
@@ -789,22 +781,24 @@
    "movies": 1
   },
   "2026-12-30": {
-   "music": 1
+   "music": 1,
+   "movies": 1
   }
  },
  "bengali_date": "2026-12-30",
  "bengali_count": 0,
  "recent_first_words": [
-  "okay",
   "a",
-  "did"
+  "did",
+  "drop"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
  "follow_cta_date": "2026-12-30",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798617813
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
