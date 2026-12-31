@@ -257,10 +257,10 @@
   "ef6f248cef28f5f4f81e7c2dc7d0fe47",
   "dc23400fc9760db7b8f286da5c13e1fe",
   "96327516037525b8448e523062560af5",
-  "5e54bce3f7e18c3bcf8324f35aa77e01"
+  "5e54bce3f7e18c3bcf8324f35aa77e01",
+  "9a860d4329d6400e67fc0e34ac38ce4b"
  ],
  "posted_titles": [
-  "chinese ai chipmaker enflame aims to raise 908 million after setting shanghai ipo price",
   "indian startups raised over 1 08 billion from june 22 to june 27 2026 fintech unicorn cred tops the list",
   "from 3 5 bn to 200 mn upgrad completes unacademy acquisition",
   "between june 08 and june 13 2026 as many as 23 indian startups from diverse sectors raised over 244 million in funding from investors these sectors include robotics wealthtech quick commerce deeptech fitness retail healthcare ai fintech ev",
@@ -509,28 +509,28 @@
   "blackpink s jisoo announces debut solo album blur",
   "xo kitty star anna cathcart reacts to netflix series cancellation a corner of my heart will always have an xo engraved on it",
   "ye hit with 439 000 final judgment after hurricane copyright infringement trial",
-  "avengers doomsday box office day 13 marvel blockbuster holds steady on tuesday with rs 6 04 crores collections approach rs 485 crores in india"
+  "avengers doomsday box office day 13 marvel blockbuster holds steady on tuesday with rs 6 04 crores collections approach rs 485 crores in india",
+  "hollywood films that crossed usd 1 billion in 2026"
  ],
- "last_post_ts": 1798625920.417283,
+ "last_post_ts": 1798711898.488466,
  "recent_categories": [
-  "movies",
   "music",
   "movies",
   "music",
-  "movies"
+  "movies",
+  "gaming"
  ],
  "recent_domains": [
-  "variety.com",
   "billboard.com",
-  "bollywoodhungama"
+  "bollywoodhungama",
+  "timesofindia.indiatimes.com"
  ],
  "recent_shapes": [
-  "guess_what",
   "question_hook",
-  "react_split"
+  "react_split",
+  "listicle"
  ],
  "recent_photo_ids": [
-  41695153,
   3697811,
   12810653,
   35120829,
@@ -539,7 +539,8 @@
   20184396,
   3709371,
   41823784,
-  38691340
+  38691340,
+  38691355
  ],
  "photo_vault": [
   {
@@ -751,15 +752,11 @@
   }
  ],
  "recent_personas": [
-  "kabir",
-  "meera"
+  "meera",
+  "kabir"
  ],
- "post_counter": 258,
+ "post_counter": 259,
  "category_days": {
-  "2026-12-24": {
-   "gaming": 1,
-   "movies": 1
-  },
   "2026-12-25": {
    "tv": 1,
    "movies": 1
@@ -783,21 +780,25 @@
   "2026-12-30": {
    "music": 1,
    "movies": 1
+  },
+  "2026-12-31": {
+   "gaming": 1
   }
  },
- "bengali_date": "2026-12-30",
+ "bengali_date": "2026-12-31",
  "bengali_count": 0,
  "recent_first_words": [
-  "a",
   "did",
-  "drop"
+  "drop",
+  "six"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-30",
+ "follow_cta_date": "2026-12-31",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798704317
+ "recent_formats": [
+  "square"
+ ],
+ "last_post_was_special": false
 }
