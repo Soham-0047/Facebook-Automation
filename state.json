@@ -258,10 +258,10 @@
   "dc23400fc9760db7b8f286da5c13e1fe",
   "96327516037525b8448e523062560af5",
   "5e54bce3f7e18c3bcf8324f35aa77e01",
-  "9a860d4329d6400e67fc0e34ac38ce4b"
+  "9a860d4329d6400e67fc0e34ac38ce4b",
+  "6bed8a455f4a6d02e97274a7757546bd"
  ],
  "posted_titles": [
-  "indian startups raised over 1 08 billion from june 22 to june 27 2026 fintech unicorn cred tops the list",
   "from 3 5 bn to 200 mn upgrad completes unacademy acquisition",
   "between june 08 and june 13 2026 as many as 23 indian startups from diverse sectors raised over 244 million in funding from investors these sectors include robotics wealthtech quick commerce deeptech fitness retail healthcare ai fintech ev",
   "zerodha gets sebi nod to enter investment banking business",
@@ -510,28 +510,28 @@
   "xo kitty star anna cathcart reacts to netflix series cancellation a corner of my heart will always have an xo engraved on it",
   "ye hit with 439 000 final judgment after hurricane copyright infringement trial",
   "avengers doomsday box office day 13 marvel blockbuster holds steady on tuesday with rs 6 04 crores collections approach rs 485 crores in india",
-  "hollywood films that crossed usd 1 billion in 2026"
+  "hollywood films that crossed usd 1 billion in 2026",
+  "the 100 most watched primetime telecasts of 2026 football world cup oscars plus so many tracker and marshals episodes variety"
  ],
- "last_post_ts": 1798711898.488466,
+ "last_post_ts": 1798747399.611384,
  "recent_categories": [
-  "music",
   "movies",
   "music",
   "movies",
-  "gaming"
+  "gaming",
+  "viral"
  ],
  "recent_domains": [
-  "billboard.com",
   "bollywoodhungama",
-  "timesofindia.indiatimes.com"
+  "timesofindia.indiatimes.com",
+  "variety.com"
  ],
  "recent_shapes": [
-  "question_hook",
   "react_split",
-  "listicle"
+  "listicle",
+  "contrarian"
  ],
  "recent_photo_ids": [
-  3697811,
   12810653,
   35120829,
   8652199,
@@ -540,7 +540,8 @@
   3709371,
   41823784,
   38691340,
-  38691355
+  38691355,
+  18573163
  ],
  "photo_vault": [
   {
@@ -632,6 +633,15 @@
    "photographer": "Caleb Oquendo",
    "appeal": 0.657,
    "ts": 1797498986
+  },
+  {
+   "id": 18573163,
+   "url": "https://images.pexels.com/photos/18573163/pexels-photo-18573163.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+   "w": 867,
+   "h": 1300,
+   "photographer": "Valeria Boltneva",
+   "appeal": 0.657,
+   "ts": 1798747395
   },
   {
    "id": 38345945,
@@ -752,15 +762,11 @@
   }
  ],
  "recent_personas": [
-  "meera",
-  "kabir"
+  "kabir",
+  "riya"
  ],
- "post_counter": 259,
+ "post_counter": 260,
  "category_days": {
-  "2026-12-25": {
-   "tv": 1,
-   "movies": 1
-  },
   "2026-12-26": {
    "space": 1,
    "movies": 1,
@@ -783,21 +789,25 @@
   },
   "2026-12-31": {
    "gaming": 1
+  },
+  "2027-01-01": {
+   "viral": 1
   }
  },
- "bengali_date": "2026-12-31",
+ "bengali_date": "2027-01-01",
  "bengali_count": 0,
  "recent_first_words": [
-  "did",
   "drop",
-  "six"
+  "six",
+  "everyone"
  ],
  "watchlist": [],
  "followups_date": "",
  "followups_today": 0,
- "follow_cta_date": "2026-12-31",
+ "follow_cta_date": "2027-01-01",
  "follow_ctas_today": 1,
- "replied_comment_ids": [],
- "liked_comment_ids": [],
- "engage_last_ts": 1798731072
+ "recent_formats": [
+  "portrait"
+ ],
+ "last_post_was_special": false
 }
